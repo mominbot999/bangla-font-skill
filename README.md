@@ -1,34 +1,52 @@
-# bangla-font-skill
+# Bangla Font Skill: 131 Free Bangla (Bengali) Fonts with CDN and AI Skill
 
-**১৩১টা ফ্রি লাইসেন্সের ইউনিকোড বাংলা ফন্ট**, ওয়েবসাইটে সরাসরি ব্যবহারের CDN লিংক, আর AI এজেন্টের (Claude, Codex, Cursor ইত্যাদি) জন্য একটা স্কিল: কোন কাজে কোন ফন্ট নিতে হবে আর বাংলা লেখা ভেঙে না গিয়ে ঠিকভাবে কীভাবে দেখাতে হয়।
+**bangla-font-skill is a free library of 131 open-license Unicode Bangla (Bengali) font families (175 styles) that you can use on any website with one line of CSS, download for Python, PDF and video projects, or give to AI coding agents (Claude, Codex, Cursor) as a ready-made skill.** Every font is OFL-1.1 or GPL licensed, so personal and commercial use is allowed. Popular fonts included: SolaimanLipi, Kalpurush, Siyam Rupali, Hind Siliguri, Noto Sans Bengali, Noto Serif Bengali, Anek Bangla, Tiro Bangla, Galada, Mina, Atma, Mukti and the Ekushey family.
 
-131 free-license Unicode Bangla (Bengali) font families with CDN-ready CSS, a JSON catalog, and an agent skill (`SKILL.md`) for websites, code and AI projects.
+**বাংলায়:** এখানে ১৩১টা ফ্রি লাইসেন্সের বাংলা ইউনিকোড ফন্ট এক জায়গায় রাখা আছে। ওয়েবসাইটে এক লাইনের CSS দিয়ে ব্যবহার করা যায়, Python, PDF বা ভিডিওর কাজে নামিয়ে নেওয়া যায়, আর AI এজেন্টকে স্কিল হিসেবে দেওয়া যায়। ব্যক্তিগত ও বাণিজ্যিক দুই কাজেই বৈধ।
 
-**Preview:** খুলুন `preview/index.html` (অথবা GitHub Pages চালু থাকলে https://mominbot999.github.io/bangla-font-skill/preview/)
+🔎 **Preview all fonts:** [preview page](https://raw.githack.com/mominbot999/bangla-font-skill/main/preview/index.html) · 📦 **Catalog:** [`fonts.json`](fonts.json) · 🤖 **Skill:** [`SKILL.md`](SKILL.md)
 
-## ওয়েবসাইটে ব্যবহার / Use on a website
+## How do I use a Bangla font on my website? / ওয়েবসাইটে বাংলা ফন্ট কীভাবে বসাব?
+
+Add one `<link>` tag with the font's slug and set `font-family`. The fonts load from the jsDelivr CDN, so there is nothing to install.
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mominbot999/bangla-font-skill@main/css/hind-siliguri.css">
 <style>body { font-family: 'Hind Siliguri', sans-serif; line-height: 1.7; }</style>
 ```
 
-যেকোনো ফন্টের জন্য `hind-siliguri` বদলে নিচের টেবিলের slug বসান। Replace the slug with any from the table below.
+Replace `hind-siliguri` with any slug from the [font list](#which-bangla-fonts-are-included--কোন-কোন-ফন্ট-আছে). Bangla text needs a line-height of 1.6 to 1.8.
 
-## AI স্কিল হিসেবে ব্যবহার / Use as an AI skill
+## Which Bangla font is best for body text? / লেখার জন্য কোন বাংলা ফন্ট ভালো?
 
-- **Claude (Claude Code / claude.ai skills):** এই রিপো ক্লোন করে ফোল্ডারটা স্কিল ফোল্ডারে রাখুন (`~/.claude/skills/bangla-font-skill/`), অথবা ZIP করে Skills-এ আপলোড করুন। `SKILL.md` ফাইলটাই স্কিল।
-- **অন্য এজেন্ট (Codex, Cursor, Copilot):** প্রজেক্টের `AGENTS.md` বা রুলস ফাইলে লিখুন: *"For Bangla text, follow https://github.com/mominbot999/bangla-font-skill/blob/main/SKILL.md"*.
+For paragraphs, use Noto Sans Bengali, Anek Bangla, Hind Siliguri, SolaimanLipi or Kalpurush; for a serif look, Noto Serif Bengali or Tiro Bangla. Fonts marked `display` in the list are for headings, posters and social media graphics. All 33 body-text fonts: AdorshoLipi, Akaash, Anek Bangla, Ani, AponaLohit, Atma, Bangla, BenSen, Bornomala, Ekushey Bangla, Ekushey Lohit, Google Sans, Hind Siliguri, Involute Sans, Kalpurush, Likhan, Lohit Bengali, Mina, Mitra, Mukti, Mukti Narrow, Noto Sans Bengali, Noto Sans Bengali UI, Noto Serif Bengali, Potro Sans Bangla, Rasel Bornali, Rochona, Rupali, Sagar, Siyam Rupali, SolaimanLipi, Tiro Bangla, UN Bangla.
 
-## Python / ছবি / ভিডিও
+## How do I use this as an AI skill? / AI স্কিল হিসেবে কীভাবে ব্যবহার করব?
+
+`SKILL.md` teaches an AI agent which Bangla font to pick and how to render Bangla without broken conjuncts (যুক্তাক্ষর).
+
+- **Claude (Claude Code or claude.ai skills):** clone this repo into your skills folder (`~/.claude/skills/bangla-font-skill/`) or upload it as a ZIP in Skills.
+- **Codex, Cursor, Copilot and other agents:** add this line to `AGENTS.md` or your rules file: *"For Bangla text, follow https://github.com/mominbot999/bangla-font-skill/blob/main/SKILL.md"*.
+
+## How do I use Bangla fonts in Python, PDF or video? / Python, PDF বা ভিডিওতে কীভাবে ব্যবহার করব?
+
+Download the TTF from the raw URL and render through a text shaper (HarfBuzz), or Bangla conjuncts will break.
 
 ```bash
 curl -L -o hind.ttf https://raw.githubusercontent.com/mominbot999/bangla-font-skill/main/fonts/hind-siliguri/hind-siliguri-regular.ttf
 ```
 
-বাংলা যুক্তাক্ষর ঠিক রাখতে Pillow-তে `layout_engine=ImageFont.Layout.RAQM` ব্যবহার করুন। বিস্তারিত `SKILL.md`-এ।
+In Pillow use `layout_engine=ImageFont.Layout.RAQM`; for PDF, print HTML with Playwright or WeasyPrint (ReportLab and FPDF do not shape Bangla); in ffmpeg use `drawtext` with `text_shaping=1`. Full rules are in [`SKILL.md`](SKILL.md).
 
-## ফন্ট তালিকা / Font list
+## Why does my Bangla text look broken? / বাংলা লেখা ভেঙে যায় কেন?
+
+Broken Bangla usually means either the text was typed in Bijoy (ANSI, e.g. SutonnyMJ) and shown in a Unicode font, or the software does not shape complex scripts. All fonts here are Unicode: convert Bijoy text to Unicode first, and use a renderer with HarfBuzz.
+
+## Are these fonts free for commercial use? / বাণিজ্যিক কাজে কি ফ্রি?
+
+Yes. Every font is under the SIL Open Font License 1.1 or GPL, which allow free personal and commercial use and redistribution. Each folder has `LICENSE.txt` with the license and the designer's copyright notice; full license texts are in [`LICENSES/`](LICENSES). Fonts come from Google Fonts, the designers' own GitHub repos (Noto, Dr Anirban Mitra, Danh Hong, Bengal Fonts and others), the Free Bangla Fonts Project, and collections where the designer wrote an OFL/GPL license inside the font file. Commercial fonts (Lipighor, Bongolipi, FontBD, Fontlipi, SutonnyMJ) are not included.
+
+## Which Bangla fonts are included? / কোন কোন ফন্ট আছে?
 
 `use`: **body** = paragraph text, **display** = headings, posters, graphics. Weights: 400 = Regular, 700 = Bold.
 
@@ -166,12 +184,11 @@ curl -L -o hind.ttf https://raw.githubusercontent.com/mominbot999/bangla-font-sk
 | UN Bangla | `un-bangla` | body | 100, 100i, 400, 400i, 700, 700i | OFL-1.1 |
 | Upohar 56 | `upohar-56` | display | 400 | OFL-1.1 |
 
-## উৎস / Sources
+## Key takeaways / সংক্ষেপে
 
-ফন্টগুলো নেওয়া হয়েছে Google Fonts, নির্মাতাদের নিজস্ব GitHub রিপো (Noto, Dr Anirban Mitra, Danh Hong, Bengal Fonts, Rochona, Rasel Bornali, BengPali, Lalsaluk ইত্যাদি), Free Bangla Fonts Project (Akaash, Ani, Jamrul, Likhan, MitraMono, Mukti), আর এমন সংগ্রহ থেকে যেখানে ফন্ট ফাইলের ভেতরেই নির্মাতা OFL/GPL লাইসেন্স লিখে দিয়েছেন। লাইসেন্স যাচাই করা যায়নি এমন কোনো ফন্ট রাখা হয়নি।
+- 131 free Bangla font families, OFL/GPL licensed, safe for commercial use.
+- One line of CSS from the jsDelivr CDN puts any of them on a website.
+- `SKILL.md` makes AI agents choose the right Bangla font and render conjuncts correctly.
+- Found a wrongly licensed font or want one added? [Open an issue](https://github.com/mominbot999/bangla-font-skill/issues). If this helps you, please give the repo a ⭐.
 
-## লাইসেন্স / Licenses
-
-সব ফন্ট OFL-1.1 বা GPL-2.0-or-later লাইসেন্সের, যা ফ্রি ব্যবহার ও শেয়ারের অনুমতি দেয়। প্রতিটা ফোল্ডারে `LICENSE.txt` আছে, পূর্ণ লাইসেন্স `LICENSES/` ফোল্ডারে। ফন্টের কপিরাইট তাদের নিজ নিজ ডিজাইনারের; এই রিপো শুধু সেগুলো এক জায়গায় সাজিয়ে দিয়েছে। কোনো ফন্টের লাইসেন্সে ভুল চোখে পড়লে Issue খুলুন, সরিয়ে দেওয়া হবে।
-
-Every font is OFL-1.1 or GPL-2.0-or-later. Copyright stays with each designer; see `fonts/<slug>/LICENSE.txt`. If any font here is listed wrongly, open an issue and it will be removed.
+Copyright of each font stays with its designer; this repository only collects and packages them.
