@@ -1,0 +1,5 @@
+Sagar
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Sagar version 0.60 - Copyright (C) 2003, Omi Azad <omiazad@dinajpur.biz>. The Latin glyphs have been taken from the Free Fonts Project (www.nongnu.org/freefonts).   This font is free software; you can
+Source: col/allubie__BanglaFontFixer-Linux-Bengali-Fonts-Installer

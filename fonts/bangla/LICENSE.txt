@@ -1,0 +1,5 @@
+Bangla
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Bangla version 1.0  This font is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 
+Source: gh/Taraldinn__soroborno-cdn

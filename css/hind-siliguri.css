@@ -2,6 +2,16 @@
 
 @font-face {
   font-family: 'Hind Siliguri';
+  src: url('../fonts/hind-siliguri/hind-siliguri-light.woff2') format('woff2'),
+       url('../fonts/hind-siliguri/hind-siliguri-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
   src: url('../fonts/hind-siliguri/hind-siliguri-regular.woff2') format('woff2'),
        url('../fonts/hind-siliguri/hind-siliguri-regular.ttf') format('truetype');
   font-weight: 400;
@@ -15,6 +25,16 @@
   src: url('../fonts/hind-siliguri/hind-siliguri-medium.woff2') format('woff2'),
        url('../fonts/hind-siliguri/hind-siliguri-medium.ttf') format('truetype');
   font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('../fonts/hind-siliguri/hind-siliguri-semibold.woff2') format('woff2'),
+       url('../fonts/hind-siliguri/hind-siliguri-semibold.ttf') format('truetype');
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;

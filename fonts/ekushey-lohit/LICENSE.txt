@@ -1,0 +1,5 @@
+Ekushey Lohit
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Glyphs are taken from "Lohit Bengali" made by Automatic Control Equipments, Pune, INDIA & adapted to UNICODE by the contributors of www.ekushey.org  TrueType hintings have been added by Alamigr Moha
+Source: col/khansaheb0709__Bangla-Fonts-Collections

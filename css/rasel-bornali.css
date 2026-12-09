@@ -1,0 +1,41 @@
+/* Rasel Bornali - license: see fonts/rasel-bornali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Rasel Bornali';
+  src: url('../fonts/rasel-bornali/rasel-bornali-regular.woff2') format('woff2'),
+       url('../fonts/rasel-bornali/rasel-bornali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Rasel Bornali';
+  src: url('../fonts/rasel-bornali/rasel-bornali-regularitalic.woff2') format('woff2'),
+       url('../fonts/rasel-bornali/rasel-bornali-regularitalic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Rasel Bornali';
+  src: url('../fonts/rasel-bornali/rasel-bornali-bold.woff2') format('woff2'),
+       url('../fonts/rasel-bornali/rasel-bornali-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Rasel Bornali';
+  src: url('../fonts/rasel-bornali/rasel-bornali-bolditalic.woff2') format('woff2'),
+       url('../fonts/rasel-bornali/rasel-bornali-bolditalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

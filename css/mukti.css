@@ -1,0 +1,11 @@
+/* Mukti - license: see fonts/mukti/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mukti';
+  src: url('../fonts/mukti/mukti-medium.woff2') format('woff2'),
+       url('../fonts/mukti/mukti-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

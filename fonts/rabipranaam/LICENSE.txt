@@ -1,0 +1,5 @@
+Rabipranaam
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: (C) 2025 Dr Anirban Mitra OFL 1.1
+Source: gh/mitradranirban__rabipranaam

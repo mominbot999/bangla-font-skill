@@ -1,0 +1,5 @@
+Involute Sans
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Thouhedul Islam Himel
+Copyright notice embedded in font: Copyright (c) 2025 Bengal Fonts (bengalfonts@gmail.com)
+Source: gh/bengalfonts__involute-sans

@@ -2,29 +2,9 @@
 
 @font-face {
   font-family: 'Noto Sans Bengali';
-  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-regular.woff2') format('woff2'),
-       url('../fonts/noto-sans-bengali/noto-sans-bengali-regular.ttf') format('truetype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
-}
-
-@font-face {
-  font-family: 'Noto Sans Bengali';
-  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-medium.woff2') format('woff2'),
-       url('../fonts/noto-sans-bengali/noto-sans-bengali-medium.ttf') format('truetype');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
-}
-
-@font-face {
-  font-family: 'Noto Sans Bengali';
-  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-bold.woff2') format('woff2'),
-       url('../fonts/noto-sans-bengali/noto-sans-bengali-bold.ttf') format('truetype');
-  font-weight: 700;
+  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-variable.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali/noto-sans-bengali-variable.ttf') format('truetype');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;

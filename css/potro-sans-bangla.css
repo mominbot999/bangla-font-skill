@@ -1,0 +1,41 @@
+/* Potro Sans Bangla - license: see fonts/potro-sans-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Potro Sans Bangla';
+  src: url('../fonts/potro-sans-bangla/potro-sans-bangla-regular.woff2') format('woff2'),
+       url('../fonts/potro-sans-bangla/potro-sans-bangla-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Potro Sans Bangla';
+  src: url('../fonts/potro-sans-bangla/potro-sans-bangla-medium.woff2') format('woff2'),
+       url('../fonts/potro-sans-bangla/potro-sans-bangla-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Potro Sans Bangla';
+  src: url('../fonts/potro-sans-bangla/potro-sans-bangla-semibold.woff2') format('woff2'),
+       url('../fonts/potro-sans-bangla/potro-sans-bangla-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Potro Sans Bangla';
+  src: url('../fonts/potro-sans-bangla/potro-sans-bangla-bold.woff2') format('woff2'),
+       url('../fonts/potro-sans-bangla/potro-sans-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

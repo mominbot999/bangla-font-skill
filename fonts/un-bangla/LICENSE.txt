@@ -1,0 +1,5 @@
+UN Bangla
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Desinged by Rajon, Unicode developed by Rashed (IMGN)
+Copyright notice embedded in font: UNDP Bangladesh
+Source: col/khansaheb0709__Bangla-Fonts-Collections

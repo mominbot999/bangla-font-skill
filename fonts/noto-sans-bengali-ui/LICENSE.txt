@@ -1,0 +1,5 @@
+Noto Sans Bengali UI
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Jelle Bosma - Monotype Design Team
+Copyright notice embedded in font: Copyright 2017 Google Inc. All Rights Reserved.
+Source: gh/notofonts__NotoSansBengaliUI

@@ -1,0 +1,91 @@
+/* Noto Sans Bengali UI - license: see fonts/noto-sans-bengali-ui/LICENSE.txt */
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-thin.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extralight.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-light.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-regular.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-medium.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-semibold.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-bold.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extrabold.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extrabold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali UI';
+  src: url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-black.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

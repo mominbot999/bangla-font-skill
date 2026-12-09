@@ -7,11 +7,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/16-december.css",
     "styles": [
       {
         "weight": 500,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/16-december/16-december-medium.woff2",
         "file_original": "fonts/16-december/16-december-medium.ttf"
       }
@@ -25,11 +27,13 @@
     ],
     "designer": "Ihtisham Ahmed",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/aayat-56.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/aayat-56/aayat-56-regular.woff2",
         "file_original": "fonts/aayat-56/aayat-56-regular.ttf"
       }
@@ -43,11 +47,13 @@
     ],
     "designer": "Nurul Alam Ador",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ador-baksho.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ador-baksho/ador-baksho-regular.woff2",
         "file_original": "fonts/ador-baksho/ador-baksho-regular.ttf"
       }
@@ -61,11 +67,13 @@
     ],
     "designer": "Nurul Alam Ador",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ador-shodesh.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ador-shodesh/ador-shodesh-regular.woff2",
         "file_original": "fonts/ador-shodesh/ador-shodesh-regular.ttf"
       }
@@ -77,13 +85,15 @@
     "license": [
       "GPL-2.0-or-later"
     ],
-    "designer": "Partha sarathi Pal",
+    "designer": "Parthasarathi Pal",
     "use": "body",
+    "source": "author-repo",
     "css": "css/adorsholipi.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/adorsholipi/adorsholipi-regular.woff2",
         "file_original": "fonts/adorsholipi/adorsholipi-regular.ttf"
       }
@@ -97,13 +107,58 @@
     ],
     "designer": "Neelakash Kshetrimayum (Latin subset based on Merriweather by Eben Sorkin)",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/aikya.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/aikya/aikya-bold.woff2",
         "file_original": "fonts/aikya/aikya-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Akaash",
+    "slug": "akaash",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "body",
+    "source": "freebangfont",
+    "css": "css/akaash.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/akaash/akaash-regular.woff2",
+        "file_original": "fonts/akaash/akaash-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Alkatra",
+    "slug": "alkatra",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Suman Bhandary",
+    "use": "display",
+    "source": "google-fonts",
+    "css": "css/alkatra.css",
+    "styles": [
+      {
+        "weight": [
+          400,
+          700
+        ],
+        "italic": false,
+        "variable": true,
+        "file_woff2": "fonts/alkatra/alkatra-variable.woff2",
+        "file_original": "fonts/alkatra/alkatra-variable.ttf"
       }
     ]
   },
@@ -115,11 +170,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/amar-bangla.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/amar-bangla/amar-bangla-regular.woff2",
         "file_original": "fonts/amar-bangla/amar-bangla-regular.ttf"
       }
@@ -133,13 +190,58 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/amar-desh.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/amar-desh/amar-desh-regular.woff2",
         "file_original": "fonts/amar-desh/amar-desh-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Anek Bangla",
+    "slug": "anek-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Sulekha Rajkumar (Bangla), Yesha Goshar (Latin)",
+    "use": "body",
+    "source": "google-fonts",
+    "css": "css/anek-bangla.css",
+    "styles": [
+      {
+        "weight": [
+          100,
+          800
+        ],
+        "italic": false,
+        "variable": true,
+        "file_woff2": "fonts/anek-bangla/anek-bangla-variable.woff2",
+        "file_original": "fonts/anek-bangla/anek-bangla-variable.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ani",
+    "slug": "ani",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "body",
+    "source": "freebangfont",
+    "css": "css/ani.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ani/ani-regular.woff2",
+        "file_original": "fonts/ani/ani-regular.ttf"
       }
     ]
   },
@@ -147,24 +249,46 @@
     "family": "Anna",
     "slug": "anna",
     "license": [
-      "GPL-2.0-or-later",
-      "OFL-1.1"
+      "GPL-2.0-or-later"
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/anna.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/anna/anna-regular.woff2",
         "file_original": "fonts/anna/anna-regular.ttf"
       },
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/anna/anna-bold.woff2",
         "file_original": "fonts/anna/anna-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "AponaLohit",
+    "slug": "aponalohit",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/aponalohit.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/aponalohit/aponalohit-regular.woff2",
+        "file_original": "fonts/aponalohit/aponalohit-regular.ttf"
       }
     ]
   },
@@ -176,11 +300,13 @@
     ],
     "designer": "Ghulam Farooque Ahmed",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/arin-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/arin-unicode/arin-unicode-regular.woff2",
         "file_original": "fonts/arin-unicode/arin-unicode-regular.ttf"
       }
@@ -194,17 +320,41 @@
     ],
     "designer": "Gregori Vincens, Jeremie Hornus, Riccardo Olocco, Yoann Minet.",
     "use": "body",
+    "source": "google-fonts",
     "css": "css/atma.css",
     "styles": [
       {
+        "weight": 300,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/atma/atma-light.woff2",
+        "file_original": "fonts/atma/atma-light.ttf"
+      },
+      {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/atma/atma-regular.woff2",
         "file_original": "fonts/atma/atma-regular.ttf"
       },
       {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/atma/atma-medium.woff2",
+        "file_original": "fonts/atma/atma-medium.ttf"
+      },
+      {
+        "weight": 600,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/atma/atma-semibold.woff2",
+        "file_original": "fonts/atma/atma-semibold.ttf"
+      },
+      {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/atma/atma-bold.woff2",
         "file_original": "fonts/atma/atma-bold.ttf"
       }
@@ -218,13 +368,98 @@
     ],
     "designer": "Abul Kalam Azad",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/azad-pori-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/azad-pori-unicode/azad-pori-unicode-regular.woff2",
         "file_original": "fonts/azad-pori-unicode/azad-pori-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Baloo Da",
+    "slug": "baloo-da",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Noopur Datye and Ek Type",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/baloo-da.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/baloo-da/baloo-da-regular.woff2",
+        "file_original": "fonts/baloo-da/baloo-da-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Baloo Da 2",
+    "slug": "baloo-da-2",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Noopur Datye, Sulekha Rajkumar and Ek Type",
+    "use": "display",
+    "source": "google-fonts",
+    "css": "css/baloo-da-2.css",
+    "styles": [
+      {
+        "weight": [
+          400,
+          800
+        ],
+        "italic": false,
+        "variable": true,
+        "file_woff2": "fonts/baloo-da-2/baloo-da-2-variable.woff2",
+        "file_original": "fonts/baloo-da-2/baloo-da-2-variable.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bangla",
+    "slug": "bangla",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/bangla.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/bangla/bangla-medium.woff2",
+        "file_original": "fonts/bangla/bangla-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "BengPali",
+    "slug": "bengpali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/bengpali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/bengpali/bengpali-regular.woff2",
+        "file_original": "fonts/bengpali/bengpali-regular.ttf"
       }
     ]
   },
@@ -236,13 +471,62 @@
     ],
     "designer": "Subrata Sen",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/bensen.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/bensen/bensen-regular.woff2",
         "file_original": "fonts/bensen/bensen-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bornomala",
+    "slug": "bornomala",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Jayed Ahsan Saad",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/bornomala.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/bornomala/bornomala-regular.woff2",
+        "file_original": "fonts/bornomala/bornomala-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/bornomala/bornomala-bold.woff2",
+        "file_original": "fonts/bornomala/bornomala-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bornomala Vintage",
+    "slug": "bornomala-vintage",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Jayed Ahsan Saad",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/bornomala-vintage.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/bornomala-vintage/bornomala-vintage-regular.woff2",
+        "file_original": "fonts/bornomala-vintage/bornomala-vintage-regular.ttf"
       }
     ]
   },
@@ -254,13 +538,55 @@
     ],
     "designer": "Subhadip Roy",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/bornoporichay.css",
     "styles": [
       {
         "weight": 300,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/bornoporichay/bornoporichay-light.woff2",
         "file_original": "fonts/bornoporichay/bornoporichay-light.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Buriganga",
+    "slug": "buriganga",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/buriganga.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/buriganga/buriganga-regular.woff2",
+        "file_original": "fonts/buriganga/buriganga-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Chata",
+    "slug": "chata",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/chata.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/chata/chata-regular.woff2",
+        "file_original": "fonts/chata/chata-regular.ttf"
       }
     ]
   },
@@ -272,13 +598,55 @@
     ],
     "designer": "Md. Shamim Reza",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/chilekotha.css",
     "styles": [
       {
         "weight": 400,
         "italic": true,
+        "variable": false,
         "file_woff2": "fonts/chilekotha/chilekotha-regularitalic.woff2",
         "file_original": "fonts/chilekotha/chilekotha-regularitalic.otf"
+      }
+    ]
+  },
+  {
+    "family": "Dakkhinee",
+    "slug": "dakkhinee",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/dakkhinee.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/dakkhinee/dakkhinee-regular.woff2",
+        "file_original": "fonts/dakkhinee/dakkhinee-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey 16 December",
+    "slug": "ekushey-16-december",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/ekushey-16-december.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ekushey-16-december/ekushey-16-december-medium.woff2",
+        "file_original": "fonts/ekushey-16-december/ekushey-16-december-medium.ttf"
       }
     ]
   },
@@ -290,11 +658,13 @@
     ],
     "designer": "Ekushey & Fontbaaz",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-aloucik.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-aloucik/ekushey-aloucik-regular.woff2",
         "file_original": "fonts/ekushey-aloucik/ekushey-aloucik-regular.ttf"
       }
@@ -308,11 +678,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-amar-bangla.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.woff2",
         "file_original": "fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.ttf"
       }
@@ -326,11 +698,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-amar-desh.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-amar-desh/ekushey-amar-desh-regular.woff2",
         "file_original": "fonts/ekushey-amar-desh/ekushey-amar-desh-regular.ttf"
       }
@@ -344,11 +718,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-ananta.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-ananta/ekushey-ananta-regular.woff2",
         "file_original": "fonts/ekushey-ananta/ekushey-ananta-regular.ttf"
       }
@@ -362,11 +738,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-azad.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-azad/ekushey-azad-regular.woff2",
         "file_original": "fonts/ekushey-azad/ekushey-azad-regular.ttf"
       }
@@ -376,22 +754,24 @@
     "family": "Ekushey Bangla",
     "slug": "ekushey-bangla",
     "license": [
-      "GPL-2.0-or-later",
-      "OFL-1.1"
+      "GPL-2.0-or-later"
     ],
     "designer": "Al Mamun Sumon",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-bangla.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-bangla/ekushey-bangla-regular.woff2",
         "file_original": "fonts/ekushey-bangla/ekushey-bangla-regular.ttf"
       },
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-bangla/ekushey-bangla-bold.woff2",
         "file_original": "fonts/ekushey-bangla/ekushey-bangla-bold.ttf"
       }
@@ -405,11 +785,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-bangla-kolom.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.woff2",
         "file_original": "fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.ttf"
       }
@@ -423,11 +805,13 @@
     ],
     "designer": "Ekushey & Fontbaaz",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-belycon.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-belycon/ekushey-belycon-regular.woff2",
         "file_original": "fonts/ekushey-belycon/ekushey-belycon-regular.ttf"
       }
@@ -441,11 +825,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-buriganga.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-buriganga/ekushey-buriganga-regular.woff2",
         "file_original": "fonts/ekushey-buriganga/ekushey-buriganga-regular.ttf"
       }
@@ -459,17 +845,20 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-durga.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-durga/ekushey-durga-regular.woff2",
         "file_original": "fonts/ekushey-durga/ekushey-durga-regular.ttf"
       },
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-durga/ekushey-durga-bold.woff2",
         "file_original": "fonts/ekushey-durga/ekushey-durga-bold.ttf"
       }
@@ -483,11 +872,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-february.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-february/ekushey-february-regular.woff2",
         "file_original": "fonts/ekushey-february/ekushey-february-regular.ttf"
       }
@@ -501,11 +892,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-ghorautra.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-ghorautra/ekushey-ghorautra-bold.woff2",
         "file_original": "fonts/ekushey-ghorautra/ekushey-ghorautra-bold.ttf"
       }
@@ -519,11 +912,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-godhuli.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-godhuli/ekushey-godhuli-regular.woff2",
         "file_original": "fonts/ekushey-godhuli/ekushey-godhuli-regular.ttf"
       }
@@ -537,11 +932,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-kolom.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-kolom/ekushey-kolom-regular.woff2",
         "file_original": "fonts/ekushey-kolom/ekushey-kolom-regular.ttf"
       }
@@ -555,13 +952,42 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-lal-sabuj.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.woff2",
         "file_original": "fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Lalsalu",
+    "slug": "ekushey-lalsalu",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/ekushey-lalsalu.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ekushey-lalsalu/ekushey-lalsalu-regular.woff2",
+        "file_original": "fonts/ekushey-lalsalu/ekushey-lalsalu-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ekushey-lalsalu/ekushey-lalsalu-bold.woff2",
+        "file_original": "fonts/ekushey-lalsalu/ekushey-lalsalu-bold.ttf"
       }
     ]
   },
@@ -573,13 +999,35 @@
     ],
     "designer": "Ekushey",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-lekhani.css",
     "styles": [
       {
         "weight": 200,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-lekhani/ekushey-lekhani-extralight.woff2",
         "file_original": "fonts/ekushey-lekhani/ekushey-lekhani-extralight.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Lohit",
+    "slug": "ekushey-lohit",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/ekushey-lohit.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ekushey-lohit/ekushey-lohit-regular.woff2",
+        "file_original": "fonts/ekushey-lohit/ekushey-lohit-regular.ttf"
       }
     ]
   },
@@ -591,11 +1039,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-mohua.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-mohua/ekushey-mohua-regular.woff2",
         "file_original": "fonts/ekushey-mohua/ekushey-mohua-regular.ttf"
       }
@@ -609,17 +1059,20 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-mukto.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-mukto/ekushey-mukto-regular.woff2",
         "file_original": "fonts/ekushey-mukto/ekushey-mukto-regular.ttf"
       },
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-mukto/ekushey-mukto-bold.woff2",
         "file_original": "fonts/ekushey-mukto/ekushey-mukto-bold.ttf"
       }
@@ -633,11 +1086,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-puja.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-puja/ekushey-puja-regular.woff2",
         "file_original": "fonts/ekushey-puja/ekushey-puja-regular.ttf"
       }
@@ -651,11 +1106,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-punarbhaba.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.woff2",
         "file_original": "fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.ttf"
       }
@@ -669,11 +1126,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-saraswatii.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-saraswatii/ekushey-saraswatii-regular.woff2",
         "file_original": "fonts/ekushey-saraswatii/ekushey-saraswatii-regular.ttf"
       }
@@ -687,13 +1146,35 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-sharifa.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-sharifa/ekushey-sharifa-regular.woff2",
         "file_original": "fonts/ekushey-sharifa/ekushey-sharifa-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Shimanto",
+    "slug": "ekushey-shimanto",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/ekushey-shimanto.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/ekushey-shimanto/ekushey-shimanto-regular.woff2",
+        "file_original": "fonts/ekushey-shimanto/ekushey-shimanto-regular.ttf"
       }
     ]
   },
@@ -705,11 +1186,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-sornaly.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-sornaly/ekushey-sornaly-regular.woff2",
         "file_original": "fonts/ekushey-sornaly/ekushey-sornaly-regular.ttf"
       }
@@ -723,11 +1206,13 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-sumit.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-sumit/ekushey-sumit-regular.woff2",
         "file_original": "fonts/ekushey-sumit/ekushey-sumit-regular.ttf"
       }
@@ -741,11 +1226,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ekushey-sumon.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ekushey-sumon/ekushey-sumon-regular.woff2",
         "file_original": "fonts/ekushey-sumon/ekushey-sumon-regular.ttf"
       }
@@ -759,11 +1246,13 @@
     ],
     "designer": "Ahmed Fazlay Rabbi",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/fazlay-sejuti-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.woff2",
         "file_original": "fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.ttf"
       }
@@ -777,11 +1266,13 @@
     ],
     "designer": "Latin by Pablo Impallari, Bengali by Jeremie Hornus, Yoann Minet, and Juan Bruce",
     "use": "display",
+    "source": "google-fonts",
     "css": "css/galada.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/galada/galada-regular.woff2",
         "file_original": "fonts/galada/galada-regular.ttf"
       }
@@ -795,13 +1286,84 @@
     ],
     "designer": "Latin by Pablo Impallari, Bengali by Jeremie Hornus, Yoann Minet, and Juan Bruce",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/galada-script-unicode.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/galada-script-unicode/galada-script-unicode-bold.woff2",
         "file_original": "fonts/galada-script-unicode/galada-script-unicode-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Google Sans",
+    "slug": "google-sans",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Google Sans Authors",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/google-sans.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-regular.woff2",
+        "file_original": "fonts/google-sans/google-sans-regular.ttf"
+      },
+      {
+        "weight": 400,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-regularitalic.woff2",
+        "file_original": "fonts/google-sans/google-sans-regularitalic.ttf"
+      },
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-medium.woff2",
+        "file_original": "fonts/google-sans/google-sans-medium.ttf"
+      },
+      {
+        "weight": 500,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-mediumitalic.woff2",
+        "file_original": "fonts/google-sans/google-sans-mediumitalic.ttf"
+      },
+      {
+        "weight": 600,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-semibold.woff2",
+        "file_original": "fonts/google-sans/google-sans-semibold.ttf"
+      },
+      {
+        "weight": 600,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-semibolditalic.woff2",
+        "file_original": "fonts/google-sans/google-sans-semibolditalic.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-bold.woff2",
+        "file_original": "fonts/google-sans/google-sans-bold.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/google-sans/google-sans-bolditalic.woff2",
+        "file_original": "fonts/google-sans/google-sans-bolditalic.ttf"
       }
     ]
   },
@@ -813,11 +1375,13 @@
     ],
     "designer": "Subhadip Roy",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/harappa-lipi.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/harappa-lipi/harappa-lipi-bold.woff2",
         "file_original": "fonts/harappa-lipi/harappa-lipi-bold.ttf"
       }
@@ -831,23 +1395,41 @@
     ],
     "designer": "Jyotish Sonowal",
     "use": "body",
+    "source": "google-fonts",
     "css": "css/hind-siliguri.css",
     "styles": [
       {
+        "weight": 300,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/hind-siliguri/hind-siliguri-light.woff2",
+        "file_original": "fonts/hind-siliguri/hind-siliguri-light.ttf"
+      },
+      {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/hind-siliguri/hind-siliguri-regular.woff2",
         "file_original": "fonts/hind-siliguri/hind-siliguri-regular.ttf"
       },
       {
         "weight": 500,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/hind-siliguri/hind-siliguri-medium.woff2",
         "file_original": "fonts/hind-siliguri/hind-siliguri-medium.ttf"
       },
       {
+        "weight": 600,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/hind-siliguri/hind-siliguri-semibold.woff2",
+        "file_original": "fonts/hind-siliguri/hind-siliguri-semibold.ttf"
+      },
+      {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/hind-siliguri/hind-siliguri-bold.woff2",
         "file_original": "fonts/hind-siliguri/hind-siliguri-bold.ttf"
       }
@@ -861,11 +1443,13 @@
     ],
     "designer": "Anand Singh Naorem",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/hoogli.css",
     "styles": [
       {
         "weight": 300,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/hoogli/hoogli-light.woff2",
         "file_original": "fonts/hoogli/hoogli-light.ttf"
       }
@@ -879,13 +1463,35 @@
     ],
     "designer": "Deepayan Sarkar",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/hortuki.css",
     "styles": [
       {
         "weight": 500,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/hortuki/hortuki-medium.woff2",
         "file_original": "fonts/hortuki/hortuki-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Involute Sans",
+    "slug": "involute-sans",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Thouhedul Islam Himel",
+    "use": "body",
+    "source": "author-repo",
+    "css": "css/involute-sans.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/involute-sans/involute-sans-regular.woff2",
+        "file_original": "fonts/involute-sans/involute-sans-regular.otf"
       }
     ]
   },
@@ -897,11 +1503,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/jannat.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/jannat/jannat-regular.woff2",
         "file_original": "fonts/jannat/jannat-regular.ttf"
       }
@@ -915,13 +1523,35 @@
     ],
     "designer": "bongolipi.com",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/kaiyum-sansisco.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/kaiyum-sansisco/kaiyum-sansisco-regular.woff2",
         "file_original": "fonts/kaiyum-sansisco/kaiyum-sansisco-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Kalaa",
+    "slug": "kalaa",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/kalaa.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/kalaa/kalaa-regular.woff2",
+        "file_original": "fonts/kalaa/kalaa-regular.ttf"
       }
     ]
   },
@@ -933,11 +1563,13 @@
     ],
     "designer": "Md. Tanbin Islam Siyam",
     "use": "body",
+    "source": "author-repo",
     "css": "css/kalpurush.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/kalpurush/kalpurush-regular.woff2",
         "file_original": "fonts/kalpurush/kalpurush-regular.ttf"
       }
@@ -951,13 +1583,35 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/lal-sabuj.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/lal-sabuj/lal-sabuj-regular.woff2",
         "file_original": "fonts/lal-sabuj/lal-sabuj-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lalsaluk",
+    "slug": "lalsaluk",
+    "license": [
+      "GPL-3.0-or-later"
+    ],
+    "designer": "Abdullah Al Aman",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/lalsaluk.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/lalsaluk/lalsaluk-regular.woff2",
+        "file_original": "fonts/lalsaluk/lalsaluk-regular.ttf"
       }
     ]
   },
@@ -969,11 +1623,13 @@
     ],
     "designer": "Deepayan Sarkar",
     "use": "body",
+    "source": "freebangfont",
     "css": "css/likhan.css",
     "styles": [
       {
         "weight": 500,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/likhan/likhan-medium.woff2",
         "file_original": "fonts/likhan/likhan-medium.ttf"
       }
@@ -987,11 +1643,13 @@
     ],
     "designer": "",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/lohit-bengali.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/lohit-bengali/lohit-bengali-regular.woff2",
         "file_original": "fonts/lohit-bengali/lohit-bengali-regular.ttf"
       }
@@ -1005,11 +1663,13 @@
     ],
     "designer": "M R I KHOKON",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/mashrafe-bangla-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.woff2",
         "file_original": "fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.ttf"
       }
@@ -1023,11 +1683,13 @@
     ],
     "designer": "Mostafizur Rahman",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/matrahin.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/matrahin/matrahin-regular.woff2",
         "file_original": "fonts/matrahin/matrahin-regular.ttf"
       }
@@ -1041,19 +1703,42 @@
     ],
     "designer": "",
     "use": "body",
+    "source": "google-fonts",
     "css": "css/mina.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mina/mina-regular.woff2",
         "file_original": "fonts/mina/mina-regular.ttf"
       },
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mina/mina-bold.woff2",
         "file_original": "fonts/mina/mina-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mitra",
+    "slug": "mitra",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "body",
+    "source": "freebangfont",
+    "css": "css/mitra.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/mitra/mitra-regular.woff2",
+        "file_original": "fonts/mitra/mitra-regular.ttf"
       }
     ]
   },
@@ -1065,11 +1750,13 @@
     ],
     "designer": "Mohinee S_A © All Rights Reserved by Fontographer Saeed Alamgir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/mohinee-s-a-unicode.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.woff2",
         "file_original": "fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.ttf"
       }
@@ -1083,19 +1770,42 @@
     ],
     "designer": "Thouhedul Islam Himel",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/mridul.css",
     "styles": [
       {
         "weight": 300,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mridul/mridul-light.woff2",
         "file_original": "fonts/mridul/mridul-light.ttf"
       },
       {
         "weight": 900,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mridul/mridul-black.woff2",
         "file_original": "fonts/mridul/mridul-black.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mukti",
+    "slug": "mukti",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "body",
+    "source": "freebangfont",
+    "css": "css/mukti.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/mukti/mukti-medium.woff2",
+        "file_original": "fonts/mukti/mukti-medium.otf"
       }
     ]
   },
@@ -1107,11 +1817,13 @@
     ],
     "designer": "Dr Anirban Mitra",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/mukti-narrow.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mukti-narrow/mukti-narrow-regular.woff2",
         "file_original": "fonts/mukti-narrow/mukti-narrow-regular.ttf"
       }
@@ -1125,11 +1837,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/mukto.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/mukto/mukto-regular.woff2",
         "file_original": "fonts/mukto/mukto-regular.ttf"
       }
@@ -1143,11 +1857,13 @@
     ],
     "designer": "Fontographer Saeed Alamgir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/natasha-s-a-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.woff2",
         "file_original": "fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.ttf"
       }
@@ -1161,11 +1877,13 @@
     ],
     "designer": "Niladri Shekhar Bala",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/nilima.css",
     "styles": [
       {
         "weight": 900,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/nilima/nilima-black.woff2",
         "file_original": "fonts/nilima/nilima-black.ttf"
       }
@@ -1175,30 +1893,98 @@
     "family": "Noto Sans Bengali",
     "slug": "noto-sans-bengali",
     "license": [
-      "GPL-2.0-or-later",
       "OFL-1.1"
     ],
-    "designer": "",
+    "designer": "Joana Ranito - Universal Thirst; Jelle Bosma - Monotype Design Team",
     "use": "body",
+    "source": "google-fonts",
     "css": "css/noto-sans-bengali.css",
     "styles": [
       {
+        "weight": [
+          100,
+          900
+        ],
+        "italic": false,
+        "variable": true,
+        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-variable.woff2",
+        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-variable.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Sans Bengali UI",
+    "slug": "noto-sans-bengali-ui",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Jelle Bosma - Monotype Design Team",
+    "use": "body",
+    "source": "author-repo",
+    "css": "css/noto-sans-bengali-ui.css",
+    "styles": [
+      {
+        "weight": 100,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-thin.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-thin.ttf"
+      },
+      {
+        "weight": 200,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extralight.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extralight.ttf"
+      },
+      {
+        "weight": 300,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-light.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-light.ttf"
+      },
+      {
         "weight": 400,
         "italic": false,
-        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-regular.woff2",
-        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-regular.ttf"
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-regular.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-regular.ttf"
       },
       {
         "weight": 500,
         "italic": false,
-        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-medium.woff2",
-        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-medium.ttf"
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-medium.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-medium.ttf"
+      },
+      {
+        "weight": 600,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-semibold.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-semibold.ttf"
       },
       {
         "weight": 700,
         "italic": false,
-        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-bold.woff2",
-        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-bold.ttf"
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-bold.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-bold.ttf"
+      },
+      {
+        "weight": 800,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extrabold.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-extrabold.ttf"
+      },
+      {
+        "weight": 900,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-black.woff2",
+        "file_original": "fonts/noto-sans-bengali-ui/noto-sans-bengali-ui-black.ttf"
       }
     ]
   },
@@ -1208,21 +1994,20 @@
     "license": [
       "OFL-1.1"
     ],
-    "designer": "Indian Type Foundry",
+    "designer": "Juan Bruce, Universal Thirst, Indian Type Foundry and the Monotype Design Team.",
     "use": "body",
+    "source": "google-fonts",
     "css": "css/noto-serif-bengali.css",
     "styles": [
       {
-        "weight": 400,
+        "weight": [
+          100,
+          900
+        ],
         "italic": false,
-        "file_woff2": "fonts/noto-serif-bengali/noto-serif-bengali-regular.woff2",
-        "file_original": "fonts/noto-serif-bengali/noto-serif-bengali-regular.ttf"
-      },
-      {
-        "weight": 700,
-        "italic": false,
-        "file_woff2": "fonts/noto-serif-bengali/noto-serif-bengali-bold.woff2",
-        "file_original": "fonts/noto-serif-bengali/noto-serif-bengali-bold.ttf"
+        "variable": true,
+        "file_woff2": "fonts/noto-serif-bengali/noto-serif-bengali-variable.woff2",
+        "file_original": "fonts/noto-serif-bengali/noto-serif-bengali-variable.ttf"
       }
     ]
   },
@@ -1234,11 +2019,13 @@
     ],
     "designer": "Desinged by S M Rashed Ahmmed, Unicode developed by S M Rashed Ahmmed",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/nusair.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/nusair/nusair-bold.woff2",
         "file_original": "fonts/nusair/nusair-bold.ttf"
       }
@@ -1252,11 +2039,13 @@
     ],
     "designer": "Oporajita by Mashbik Mathew",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/oporajita.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/oporajita/oporajita-regular.woff2",
         "file_original": "fonts/oporajita/oporajita-regular.ttf"
       }
@@ -1270,13 +2059,56 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/paapri.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/paapri/paapri-regular.woff2",
         "file_original": "fonts/paapri/paapri-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Potro Sans Bangla",
+    "slug": "potro-sans-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Jayed Ahsan Saad",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/potro-sans-bangla.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/potro-sans-bangla/potro-sans-bangla-regular.woff2",
+        "file_original": "fonts/potro-sans-bangla/potro-sans-bangla-regular.ttf"
+      },
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/potro-sans-bangla/potro-sans-bangla-medium.woff2",
+        "file_original": "fonts/potro-sans-bangla/potro-sans-bangla-medium.ttf"
+      },
+      {
+        "weight": 600,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/potro-sans-bangla/potro-sans-bangla-semibold.woff2",
+        "file_original": "fonts/potro-sans-bangla/potro-sans-bangla-semibold.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/potro-sans-bangla/potro-sans-bangla-bold.woff2",
+        "file_original": "fonts/potro-sans-bangla/potro-sans-bangla-bold.ttf"
       }
     ]
   },
@@ -1288,11 +2120,13 @@
     ],
     "designer": "Mahothir Mohammad",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/prahosonik.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/prahosonik/prahosonik-bold.woff2",
         "file_original": "fonts/prahosonik/prahosonik-bold.ttf"
       }
@@ -1306,13 +2140,35 @@
     ],
     "designer": "Solaiman Karim",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/qayyum-book.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/qayyum-book/qayyum-book-regular.woff2",
         "file_original": "fonts/qayyum-book/qayyum-book-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rabipranaam",
+    "slug": "rabipranaam",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/rabipranaam.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rabipranaam/rabipranaam-regular.woff2",
+        "file_original": "fonts/rabipranaam/rabipranaam-regular.ttf"
       }
     ]
   },
@@ -1324,13 +2180,56 @@
     ],
     "designer": "Rafayet Ahmed Shakil",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/rafayet-rangan.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/rafayet-rangan/rafayet-rangan-regular.woff2",
         "file_original": "fonts/rafayet-rangan/rafayet-rangan-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rasel Bornali",
+    "slug": "rasel-bornali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Md. Rasel Rahman Rocky",
+    "use": "body",
+    "source": "author-repo",
+    "css": "css/rasel-bornali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rasel-bornali/rasel-bornali-regular.woff2",
+        "file_original": "fonts/rasel-bornali/rasel-bornali-regular.ttf"
+      },
+      {
+        "weight": 400,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/rasel-bornali/rasel-bornali-regularitalic.woff2",
+        "file_original": "fonts/rasel-bornali/rasel-bornali-regularitalic.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rasel-bornali/rasel-bornali-bold.woff2",
+        "file_original": "fonts/rasel-bornali/rasel-bornali-bold.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/rasel-bornali/rasel-bornali-bolditalic.woff2",
+        "file_original": "fonts/rasel-bornali/rasel-bornali-bolditalic.ttf"
       }
     ]
   },
@@ -1342,11 +2241,13 @@
     ],
     "designer": "Ahsun Al Mahfuz Rasel",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/rasel-himel-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/rasel-himel-unicode/rasel-himel-unicode-regular.woff2",
         "file_original": "fonts/rasel-himel-unicode/rasel-himel-unicode-regular.ttf"
       }
@@ -1360,13 +2261,42 @@
     ],
     "designer": "Designe & Develop by Rasel",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/rasel-monohor.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/rasel-monohor/rasel-monohor-regular.woff2",
         "file_original": "fonts/rasel-monohor/rasel-monohor-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rochona",
+    "slug": "rochona",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Inan",
+    "use": "body",
+    "source": "author-repo",
+    "css": "css/rochona.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rochona/rochona-regular.woff2",
+        "file_original": "fonts/rochona/rochona-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rochona/rochona-bold.woff2",
+        "file_original": "fonts/rochona/rochona-bold.ttf"
       }
     ]
   },
@@ -1378,11 +2308,13 @@
     ],
     "designer": "Risat Rajin",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/roktakto-tuli.css",
     "styles": [
       {
         "weight": 200,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/roktakto-tuli/roktakto-tuli-extralight.woff2",
         "file_original": "fonts/roktakto-tuli/roktakto-tuli-extralight.ttf"
       }
@@ -1396,13 +2328,35 @@
     ],
     "designer": "Sakib Hasan Ruhin",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ruhin-ruhidia.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ruhin-ruhidia/ruhin-ruhidia-bold.woff2",
         "file_original": "fonts/ruhin-ruhidia/ruhin-ruhidia-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rupali",
+    "slug": "rupali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Solaiman Karim",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/rupali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/rupali/rupali-regular.woff2",
+        "file_original": "fonts/rupali/rupali-regular.ttf"
       }
     ]
   },
@@ -1414,13 +2368,35 @@
     ],
     "designer": "Niladri Shekhar Bala",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/ruposhi-bangla.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/ruposhi-bangla/ruposhi-bangla-bold.woff2",
         "file_original": "fonts/ruposhi-bangla/ruposhi-bangla-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sabala",
+    "slug": "sabala",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Danh Hong",
+    "use": "display",
+    "source": "collection-embedded-license",
+    "css": "css/sabala.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/sabala/sabala-regular.woff2",
+        "file_original": "fonts/sabala/sabala-regular.ttf"
       }
     ]
   },
@@ -1432,13 +2408,55 @@
     ],
     "designer": "Sadia Afroz",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/sadia-moontaha.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/sadia-moontaha/sadia-moontaha-regular.woff2",
         "file_original": "fonts/sadia-moontaha/sadia-moontaha-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sagar",
+    "slug": "sagar",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/sagar.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/sagar/sagar-medium.woff2",
+        "file_original": "fonts/sagar/sagar-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sapa",
+    "slug": "sapa",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/sapa.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/sapa/sapa-regular.woff2",
+        "file_original": "fonts/sapa/sapa-regular.ttf"
       }
     ]
   },
@@ -1450,11 +2468,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shimanto.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shimanto/shimanto-regular.woff2",
         "file_original": "fonts/shimanto/shimanto-regular.ttf"
       }
@@ -1468,11 +2488,13 @@
     ],
     "designer": "Shorif Uddin Shishir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-ador-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-ador-unicode/shorif-ador-unicode-regular.woff2",
         "file_original": "fonts/shorif-ador-unicode/shorif-ador-unicode-regular.ttf"
       }
@@ -1486,11 +2508,13 @@
     ],
     "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-bongobondhu.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-bongobondhu/shorif-bongobondhu-bold.woff2",
         "file_original": "fonts/shorif-bongobondhu/shorif-bongobondhu-bold.ttf"
       }
@@ -1504,11 +2528,13 @@
     ],
     "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-choyon.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-choyon/shorif-choyon-regular.woff2",
         "file_original": "fonts/shorif-choyon/shorif-choyon-regular.ttf"
       }
@@ -1522,11 +2548,13 @@
     ],
     "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-ganga.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-ganga/shorif-ganga-bold.woff2",
         "file_original": "fonts/shorif-ganga/shorif-ganga-bold.ttf"
       }
@@ -1540,11 +2568,13 @@
     ],
     "designer": "Shorif Uddin Shishir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-jesmin.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-jesmin/shorif-jesmin-regular.woff2",
         "file_original": "fonts/shorif-jesmin/shorif-jesmin-regular.ttf"
       }
@@ -1558,11 +2588,13 @@
     ],
     "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-mitali.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-mitali/shorif-mitali-regular.woff2",
         "file_original": "fonts/shorif-mitali/shorif-mitali-regular.ttf"
       }
@@ -1576,11 +2608,13 @@
     ],
     "designer": "Shorif Uddin Shishir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-padmabati.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-padmabati/shorif-padmabati-regular.woff2",
         "file_original": "fonts/shorif-padmabati/shorif-padmabati-regular.ttf"
       }
@@ -1594,11 +2628,13 @@
     ],
     "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-sandwip.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-sandwip/shorif-sandwip-regular.woff2",
         "file_original": "fonts/shorif-sandwip/shorif-sandwip-regular.ttf"
       }
@@ -1612,13 +2648,35 @@
     ],
     "designer": "Shorif Uddin Shishir",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/shorif-teesta.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/shorif-teesta/shorif-teesta-regular.woff2",
         "file_original": "fonts/shorif-teesta/shorif-teesta-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Siha",
+    "slug": "siha",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Danh Hong",
+    "use": "display",
+    "source": "author-repo",
+    "css": "css/siha.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/siha/siha-regular.woff2",
+        "file_original": "fonts/siha/siha-regular.ttf"
       }
     ]
   },
@@ -1630,11 +2688,13 @@
     ],
     "designer": "",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/siyam-rupali.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/siyam-rupali/siyam-rupali-regular.woff2",
         "file_original": "fonts/siyam-rupali/siyam-rupali-regular.ttf"
       }
@@ -1648,11 +2708,13 @@
     ],
     "designer": "Solaiman Karim",
     "use": "body",
+    "source": "original collection (embedded license)",
     "css": "css/solaimanlipi.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/solaimanlipi/solaimanlipi-regular.woff2",
         "file_original": "fonts/solaimanlipi/solaimanlipi-regular.ttf"
       }
@@ -1666,11 +2728,13 @@
     ],
     "designer": "Rahman R Hillol, hillolvai@gmail.com, +8801722222609",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/somoyer-srot-unicode.css",
     "styles": [
       {
         "weight": 700,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.woff2",
         "file_original": "fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.ttf"
       }
@@ -1684,11 +2748,13 @@
     ],
     "designer": "Al Mamun Sumon",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/sornaly.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/sornaly/sornaly-regular.woff2",
         "file_original": "fonts/sornaly/sornaly-regular.ttf"
       }
@@ -1702,11 +2768,13 @@
     ],
     "designer": "Subhadip Roy",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/subhasis-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/subhasis-unicode/subhasis-unicode-regular.woff2",
         "file_original": "fonts/subhasis-unicode/subhasis-unicode-regular.ttf"
       }
@@ -1720,13 +2788,42 @@
     ],
     "designer": "",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/tajin.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/tajin/tajin-regular.woff2",
         "file_original": "fonts/tajin/tajin-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Tiro Bangla",
+    "slug": "tiro-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Bangla: John Hudson & Fiona Ross, assisted by Neelakash Kshetrimayum. Latin: Joh",
+    "use": "body",
+    "source": "google-fonts",
+    "css": "css/tiro-bangla.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/tiro-bangla/tiro-bangla-regular.woff2",
+        "file_original": "fonts/tiro-bangla/tiro-bangla-regular.ttf"
+      },
+      {
+        "weight": 400,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/tiro-bangla/tiro-bangla-regularitalic.woff2",
+        "file_original": "fonts/tiro-bangla/tiro-bangla-regularitalic.ttf"
       }
     ]
   },
@@ -1738,11 +2835,13 @@
     ],
     "designer": "Taufiqur Rahman",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/toha-borno-unicode.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/toha-borno-unicode/toha-borno-unicode-regular.woff2",
         "file_original": "fonts/toha-borno-unicode/toha-borno-unicode-regular.ttf"
       }
@@ -1756,13 +2855,70 @@
     ],
     "designer": "Risat Rajin",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/tuli.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/tuli/tuli-regular.woff2",
         "file_original": "fonts/tuli/tuli-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "UN Bangla",
+    "slug": "un-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Desinged by Rajon, Unicode developed by Rashed (IMGN)",
+    "use": "body",
+    "source": "collection-embedded-license",
+    "css": "css/un-bangla.css",
+    "styles": [
+      {
+        "weight": 100,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-thin.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-thin.ttf"
+      },
+      {
+        "weight": 100,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-thinitalic.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-thinitalic.ttf"
+      },
+      {
+        "weight": 400,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-regular.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-regular.ttf"
+      },
+      {
+        "weight": 400,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-regularitalic.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-regularitalic.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-bold.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-bold.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": true,
+        "variable": false,
+        "file_woff2": "fonts/un-bangla/un-bangla-bolditalic.woff2",
+        "file_original": "fonts/un-bangla/un-bangla-bolditalic.ttf"
       }
     ]
   },
@@ -1774,11 +2930,13 @@
     ],
     "designer": "Ihtishaam Ahmed",
     "use": "display",
+    "source": "original collection (embedded license)",
     "css": "css/upohar-56.css",
     "styles": [
       {
         "weight": 400,
         "italic": false,
+        "variable": false,
         "file_woff2": "fonts/upohar-56/upohar-56-regular.woff2",
         "file_original": "fonts/upohar-56/upohar-56-regular.ttf"
       }

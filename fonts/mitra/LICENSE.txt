@@ -1,0 +1,5 @@
+Mitra
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: GNU GPL2+ with Font exception (C) 2002-2022 Dr Anirban Mitra  You are allowed to distribute or use this software in as many computer systems as you wish, with or without modifications provided you tra
+Source: fbf/MitraMono.ttf

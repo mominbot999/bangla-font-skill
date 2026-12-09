@@ -1,16 +1,16 @@
 ---
 name: bangla-font-skill
-description: Use when a website, app, document, image, video or AI project needs Bangla (Bengali) text rendered in a good font. Gives 95 free-license Unicode Bangla font families with ready CDN CSS, a fonts.json catalog, and the rendering rules (shaping, Pillow/raqm, PDF, ffmpeg, Bijoy vs Unicode) that keep Bangla conjuncts from breaking.
+description: Use when a website, app, document, image, video or AI project needs Bangla (Bengali) text rendered in a good font. Gives 131 free-license Unicode Bangla font families with ready CDN CSS, a fonts.json catalog, and the rendering rules (shaping, Pillow/raqm, PDF, ffmpeg, Bijoy vs Unicode) that keep Bangla conjuncts from breaking.
 ---
 
 # Bangla Font Skill
 
-A library of **95 free-license Unicode Bangla font families** (OFL-1.1 or GPL-2.0-or-later), served from GitHub through jsDelivr, plus the rules for rendering Bangla correctly in any stack.
+A library of **131 free-license Unicode Bangla font families** (OFL-1.1 or GPL-2.0-or-later), served from GitHub through jsDelivr, plus the rules for rendering Bangla correctly in any stack.
 
 - Repo: https://github.com/mominbot999/bangla-font-skill
 - CDN base: `https://cdn.jsdelivr.net/gh/mominbot999/bangla-font-skill@main/`
 - Raw file base: `https://raw.githubusercontent.com/mominbot999/bangla-font-skill/main/`
-- Catalog: `fonts.json` (family, slug, license, designer, `use` = `body` or `display`, css path, every style with its woff2 and ttf/otf path)
+- Catalog: `fonts.json` (family, slug, license, designer, source, `use` = `body` or `display`, css path, every style with its woff2 and ttf/otf path). A style with `"variable": true` is a variable font: its `weight` is a `[min, max]` range and one file covers every weight in it.
 - Visual preview of every font: `preview/index.html`
 
 ## 1. Pick a font
@@ -19,14 +19,17 @@ Read `fonts.json` when you need the full list. Quick picks:
 
 | Need | Use |
 |---|---|
-| Body text, news, articles, apps | `Noto Sans Bengali`, `Hind Siliguri`, `SolaimanLipi`, `Kalpurush`, `Siyam Rupali` |
-| Formal / book / serif | `Noto Serif Bengali`, `AdorshoLipi`, `Likhan` |
+| Body text, news, articles, apps | `Noto Sans Bengali`, `Anek Bangla`, `Hind Siliguri`, `SolaimanLipi`, `Kalpurush`, `Siyam Rupali` |
+| App / UI (tight line height) | `Noto Sans Bengali UI`, `Google Sans`, `Involute Sans`, `Rochona` |
+| Formal / book / serif | `Noto Serif Bengali`, `Tiro Bangla`, `AdorshoLipi`, `Mukti` |
+| Monospace / code | `Mitra` (MitraMono) |
+| Handwriting | `Rabipranaam` (Tagore's hand), `BenSen`, `Likhan` |
 | Friendly / rounded UI | `Mina`, `Atma` |
 | Headlines, posters, social graphics | any family with `"use": "display"` (e.g. `Galada`, `Ekushey Bangla Kolom`, `Mridul`, `Chilekotha`, `Ruhin Ruhidia`) |
 
 Rules:
 - Use a `body` family for paragraphs. Display families are for short headings only; many have one weight.
-- Only request weights that exist in `styles` for that family. Do not fake bold on a single-weight font (`font-synthesis: none`).
+- Only request weights that exist in `styles` for that family (any value inside the range for a variable font). Do not fake bold on a single-weight font (`font-synthesis: none`).
 - Always pair with a Latin fallback: `font-family: 'Hind Siliguri', 'Noto Sans Bengali', system-ui, sans-serif;`
 
 ## 2. Websites (HTML / CSS)
@@ -80,7 +83,7 @@ Get a font file:
 curl -L -o hind.ttf https://raw.githubusercontent.com/mominbot999/bangla-font-skill/main/fonts/hind-siliguri/hind-siliguri-regular.ttf
 ```
 
-(Some families ship `.otf` instead of `.ttf`; read the exact path from `fonts.json` → `styles[].file_original`.)
+(Some families ship `.otf` instead of `.ttf`, and some are variable fonts; read the exact path from `fonts.json` → `styles[].file_original`. With a variable font in Pillow, pick the weight with `font.set_variation_by_axes([700])`.)
 
 **Bangla must go through a text shaper (HarfBuzz).** Without shaping, conjuncts (ক্ষ, ন্ত্র, জ্ঞ) split apart and vowel signs land in the wrong place. Check every tool:
 

@@ -1,4 +1,6 @@
 Matrahin
 License: OFL-1.1 (full text in /LICENSES)
 Designer/Foundry: Mostafizur Rahman
-Copyright notice embedded in font: Designer : Mostafizur Rahman                                     Developer: Al Mamun Hossen (Sumon) License, Version 1.0. No modification of the license is permitted, only verbatim copy is allowed.T
+Copyright notice embedded in font: Designer : Mostafizur Rahman                                     Developer: Al Mamun Hossen (Sumon)
+ License, Version 1.0.
+ No modification of the license is permitted, only verbatim copy is allowed.T

@@ -1,0 +1,5 @@
+Bornomala Vintage
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Jayed Ahsan Saad
+Copyright notice embedded in font: Copyright © Codepotro. All Rights Reserved.
+Source: gh/Taraldinn__soroborno-cdn

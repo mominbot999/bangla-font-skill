@@ -1,0 +1,5 @@
+Mukti
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: GNU GPL3+ © Mukta Bangla Font Project 2002-2022 Free Software. For detail licence agreement see www.gnu.org/licences/gpl.txt  As a special exception, if you create a document which uses this font, and
+Source: fbf/mukti.otf

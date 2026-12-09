@@ -1,0 +1,5 @@
+Lalsaluk
+License: GPL-3.0-or-later (full text in /LICENSES)
+Designer/Foundry: Abdullah Al Aman
+Copyright notice embedded in font: GNU GPL
+Source: gh/amanbd__lalsaluk

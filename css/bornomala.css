@@ -1,0 +1,21 @@
+/* Bornomala - license: see fonts/bornomala/LICENSE.txt */
+
+@font-face {
+  font-family: 'Bornomala';
+  src: url('../fonts/bornomala/bornomala-regular.woff2') format('woff2'),
+       url('../fonts/bornomala/bornomala-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Bornomala';
+  src: url('../fonts/bornomala/bornomala-bold.woff2') format('woff2'),
+       url('../fonts/bornomala/bornomala-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

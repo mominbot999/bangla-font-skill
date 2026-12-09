@@ -1,0 +1,5 @@
+BengPali
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Developer: PaaLi  A font face edited from 'Kalpurush', made by Tanbin Islam Siyam of Omicronlab. # https://www.omicronlab.com/bangla-fonts.html # https://github.com/potasiyam/Kalpurush  2025 November 
+Source: gh/paa-li__BengPali

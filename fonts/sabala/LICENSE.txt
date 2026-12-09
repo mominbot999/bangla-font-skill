@@ -1,0 +1,5 @@
+Sabala
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Danh Hong
+Copyright notice embedded in font: Typeface © Danh Hong. 2015. All Rights Reserved
+Source: gh/danhhong__Sabala

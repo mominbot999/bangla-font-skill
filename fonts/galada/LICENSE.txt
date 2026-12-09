@@ -2,3 +2,4 @@ Galada
 License: OFL-1.1 (full text in /LICENSES)
 Designer/Foundry: Latin by Pablo Impallari, Bengali by Jeremie Hornus, Yoann Minet, and Juan Bruce
 Copyright notice embedded in font: Copyright (c) 2010 by Pablo Impallari (www.impallari.com). Copyright (c) 2015 by black foundry (www.black-foundry.com)
+Source: gf/galada__ofl

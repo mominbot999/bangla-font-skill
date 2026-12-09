@@ -1,4 +1,5 @@
 AdorshoLipi
 License: GPL-2.0-or-later (full text in /LICENSES)
-Designer/Foundry: Partha sarathi Pal
-Copyright notice embedded in font: Designed by: Partha sarathi Pal <p.s.pal.2006@gmail.com> This font is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free
+Designer/Foundry: Parthasarathi Pal
+Copyright notice embedded in font: 
+Source: gh/shabab__AdorshoLipi-font

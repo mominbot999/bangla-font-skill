@@ -2,3 +2,4 @@ Kalpurush
 License: OFL-1.1 (full text in /LICENSES)
 Designer/Foundry: Md. Tanbin Islam Siyam
 Copyright notice embedded in font: Developer: Tanbin Islam Siyam Developed under 'Avro Font Development Project'. http://www.omicronlab.com  This Font Software is licensed under the SIL Open Font License, Version 1.0. No modificati
+Source: gh/potasiyam__Kalpurush

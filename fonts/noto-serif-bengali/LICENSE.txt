@@ -1,4 +1,5 @@
 Noto Serif Bengali
 License: OFL-1.1 (full text in /LICENSES)
-Designer/Foundry: Indian Type Foundry
-Copyright notice embedded in font: Copyright 2016 Google Inc. All Rights Reserved.
+Designer/Foundry: Juan Bruce, Universal Thirst, Indian Type Foundry and the Monotype Design Team.
+Copyright notice embedded in font: Copyright 2025 The Noto Project Authors (https://github.com/notofonts/bengali)
+Source: gf/notoserifbengali__ofl

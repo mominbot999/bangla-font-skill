@@ -1,0 +1,5 @@
+Dakkhinee
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: Copyright 2024 The Dakkhinee Project Authors (github.com/mitradranirban/font-dakkhinee)
+Source: gh/mitradranirban__font-dakkhinee

@@ -1,0 +1,5 @@
+Tiro Bangla
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Bangla: John Hudson & Fiona Ross, assisted by Neelakash Kshetrimayum. Latin: Joh
+Copyright notice embedded in font: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
+Source: gf/tirobangla__ofl

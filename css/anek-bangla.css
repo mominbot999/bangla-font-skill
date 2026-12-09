@@ -1,0 +1,11 @@
+/* Anek Bangla - license: see fonts/anek-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Anek Bangla';
+  src: url('../fonts/anek-bangla/anek-bangla-variable.woff2') format('woff2'),
+       url('../fonts/anek-bangla/anek-bangla-variable.ttf') format('truetype');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

@@ -1,0 +1,61 @@
+/* UN Bangla - license: see fonts/un-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-thin.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-thinitalic.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-thinitalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-regular.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-regularitalic.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-regularitalic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-bold.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'UN Bangla';
+  src: url('../fonts/un-bangla/un-bangla-bolditalic.woff2') format('woff2'),
+       url('../fonts/un-bangla/un-bangla-bolditalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

@@ -1,0 +1,11 @@
+/* Bangla - license: see fonts/bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Bangla';
+  src: url('../fonts/bangla/bangla-medium.woff2') format('woff2'),
+       url('../fonts/bangla/bangla-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

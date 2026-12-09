@@ -1,0 +1,11 @@
+/* AponaLohit - license: see fonts/aponalohit/LICENSE.txt */
+
+@font-face {
+  font-family: 'AponaLohit';
+  src: url('../fonts/aponalohit/aponalohit-regular.woff2') format('woff2'),
+       url('../fonts/aponalohit/aponalohit-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

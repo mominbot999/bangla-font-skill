@@ -1,0 +1,5 @@
+Ani
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: GPL2+FE © 2002-22 Dr Anirban Mitra
+Source: fbf/Ani.ttf

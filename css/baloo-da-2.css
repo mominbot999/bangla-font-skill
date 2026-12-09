@@ -1,0 +1,11 @@
+/* Baloo Da 2 - license: see fonts/baloo-da-2/LICENSE.txt */
+
+@font-face {
+  font-family: 'Baloo Da 2';
+  src: url('../fonts/baloo-da-2/baloo-da-2-variable.woff2') format('woff2'),
+       url('../fonts/baloo-da-2/baloo-da-2-variable.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

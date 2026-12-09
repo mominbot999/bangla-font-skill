@@ -1,0 +1,5 @@
+Google Sans
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Google Sans Authors
+Copyright notice embedded in font: Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)
+Source: gh/Taraldinn__soroborno-cdn

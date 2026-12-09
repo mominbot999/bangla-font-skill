@@ -1,0 +1,5 @@
+Alkatra
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Suman Bhandary
+Copyright notice embedded in font: Copyright 2022 The Alkatra Project Authors (https://github.com/suman51284/Alkatra)
+Source: gf/alkatra__ofl

@@ -1,0 +1,5 @@
+Akaash
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Copyright (C) 2002  Sayamindu Dasgupta and Palash Baran Pal. This font is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the 
+Source: fbf/AkaashNormal.ttf
