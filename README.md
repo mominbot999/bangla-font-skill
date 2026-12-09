@@ -15,7 +15,7 @@ Add one `<link>` tag with the font's slug and set `font-family`. The fonts load 
 <style>body { font-family: 'Hind Siliguri', sans-serif; line-height: 1.7; }</style>
 ```
 
-Replace `hind-siliguri` with any slug from the [font list](#which-bangla-fonts-are-included--কোন-কোন-ফন্ট-আছে). Bangla text needs a line-height of 1.6 to 1.8.
+Replace `hind-siliguri` with any slug from the font list at the bottom of this page (or [onts.json](fonts.json)). Bangla text needs a line-height of 1.6 to 1.8.
 
 ## Which Bangla font is best for body text? / লেখার জন্য কোন বাংলা ফন্ট ভালো?
 
