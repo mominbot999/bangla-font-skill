@@ -1,0 +1,4 @@
+Hortuki
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Deepayan Sarkar
+Copyright notice embedded in font: Copyright (C) Deepayan Sarkar <deepayan@bengalinux.org>, Free Software Foundation, Inc. (non-Bengali glyphs).

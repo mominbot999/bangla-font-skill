@@ -1,0 +1,21 @@
+/* Atma - license: see fonts/atma/LICENSE.txt */
+
+@font-face {
+  font-family: 'Atma';
+  src: url('../fonts/atma/atma-regular.woff2') format('woff2'),
+       url('../fonts/atma/atma-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Atma';
+  src: url('../fonts/atma/atma-bold.woff2') format('woff2'),
+       url('../fonts/atma/atma-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

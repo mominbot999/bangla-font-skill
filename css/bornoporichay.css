@@ -1,0 +1,11 @@
+/* Bornoporichay - license: see fonts/bornoporichay/LICENSE.txt */
+
+@font-face {
+  font-family: 'Bornoporichay';
+  src: url('../fonts/bornoporichay/bornoporichay-light.woff2') format('woff2'),
+       url('../fonts/bornoporichay/bornoporichay-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

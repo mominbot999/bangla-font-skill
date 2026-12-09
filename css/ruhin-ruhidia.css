@@ -1,0 +1,11 @@
+/* Ruhin Ruhidia - license: see fonts/ruhin-ruhidia/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ruhin Ruhidia';
+  src: url('../fonts/ruhin-ruhidia/ruhin-ruhidia-bold.woff2') format('woff2'),
+       url('../fonts/ruhin-ruhidia/ruhin-ruhidia-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

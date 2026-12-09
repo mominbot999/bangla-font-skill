@@ -1,0 +1,11 @@
+/* Natasha S_A Unicode - license: see fonts/natasha-s-a-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Natasha S_A Unicode';
+  src: url('../fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.woff2') format('woff2'),
+       url('../fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

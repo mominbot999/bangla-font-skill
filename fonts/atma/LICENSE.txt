@@ -1,0 +1,4 @@
+Atma
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Gregori Vincens, Jeremie Hornus, Riccardo Olocco, Yoann Minet.
+Copyright notice embedded in font: Copyright 2015 The Atma Project Authors (www.black-foundry.com)

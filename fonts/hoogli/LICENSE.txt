@@ -1,0 +1,4 @@
+Hoogli
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Anand Singh Naorem
+Copyright notice embedded in font: Copyright ©2016 The Hoogli Authors

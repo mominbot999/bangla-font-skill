@@ -1,0 +1,11 @@
+/* Ekushey Ghorautra - license: see fonts/ekushey-ghorautra/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Ghorautra';
+  src: url('../fonts/ekushey-ghorautra/ekushey-ghorautra-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-ghorautra/ekushey-ghorautra-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

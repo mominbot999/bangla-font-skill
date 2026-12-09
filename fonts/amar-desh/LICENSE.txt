@@ -1,0 +1,4 @@
+Amar Desh
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Al Mamun Sumon
+Copyright notice embedded in font: GNU GPL

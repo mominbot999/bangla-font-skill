@@ -1,0 +1,11 @@
+/* Chilekotha - license: see fonts/chilekotha/LICENSE.txt */
+
+@font-face {
+  font-family: 'Chilekotha';
+  src: url('../fonts/chilekotha/chilekotha-regularitalic.woff2') format('woff2'),
+       url('../fonts/chilekotha/chilekotha-regularitalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

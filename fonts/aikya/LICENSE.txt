@@ -1,0 +1,4 @@
+Aikya
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Neelakash Kshetrimayum (Latin subset based on Merriweather by Eben Sorkin)
+Copyright notice embedded in font: Copyright ©2016 The Aikya Authors

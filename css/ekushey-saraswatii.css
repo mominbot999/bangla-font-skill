@@ -1,0 +1,11 @@
+/* Ekushey Saraswatii - license: see fonts/ekushey-saraswatii/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Saraswatii';
+  src: url('../fonts/ekushey-saraswatii/ekushey-saraswatii-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-saraswatii/ekushey-saraswatii-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

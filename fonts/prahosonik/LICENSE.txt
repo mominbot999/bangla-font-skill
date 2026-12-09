@@ -1,0 +1,4 @@
+Prahosonik
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: Mahothir Mohammad
+Copyright notice embedded in font: Copyright (c) 2019 by Bengal Fonts. All rights reserved.

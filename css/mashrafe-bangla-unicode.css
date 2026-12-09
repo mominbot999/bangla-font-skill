@@ -1,0 +1,11 @@
+/* Mashrafe Bangla Unicode - license: see fonts/mashrafe-bangla-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mashrafe Bangla Unicode';
+  src: url('../fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.woff2') format('woff2'),
+       url('../fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

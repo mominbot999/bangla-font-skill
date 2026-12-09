@@ -1,0 +1,4 @@
+Lohit Bengali
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Copyright 2011-12 Lohit Fonts Project contributors. <http://fedorahosted.org/lohit>     Licensed under the SIL Open Font License 1.1 (see file OFL.txt)

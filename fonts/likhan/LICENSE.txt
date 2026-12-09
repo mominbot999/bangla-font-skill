@@ -1,0 +1,4 @@
+Likhan
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Deepayan Sarkar
+Copyright notice embedded in font: Copyright Deepayan Sarkar <deepayan@bengalinux.org>  License: GPL version 2 (or later, at your option).

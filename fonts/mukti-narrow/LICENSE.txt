@@ -1,0 +1,4 @@
+Mukti Narrow
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Dr Anirban Mitra
+Copyright notice embedded in font: GNU GPL © Mukta Bangla Font Project 2003 Free Software. For detail licence agreement see www.gnu.org/licences/gpl.txt

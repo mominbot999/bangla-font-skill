@@ -1,0 +1,11 @@
+/* Ekushey Lekhani - license: see fonts/ekushey-lekhani/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Lekhani';
+  src: url('../fonts/ekushey-lekhani/ekushey-lekhani-extralight.woff2') format('woff2'),
+       url('../fonts/ekushey-lekhani/ekushey-lekhani-extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

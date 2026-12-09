@@ -1,0 +1,11 @@
+/* Ruposhi Bangla - license: see fonts/ruposhi-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ruposhi Bangla';
+  src: url('../fonts/ruposhi-bangla/ruposhi-bangla-bold.woff2') format('woff2'),
+       url('../fonts/ruposhi-bangla/ruposhi-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

@@ -1,0 +1,21 @@
+/* Mridul - license: see fonts/mridul/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mridul';
+  src: url('../fonts/mridul/mridul-light.woff2') format('woff2'),
+       url('../fonts/mridul/mridul-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Mridul';
+  src: url('../fonts/mridul/mridul-black.woff2') format('woff2'),
+       url('../fonts/mridul/mridul-black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

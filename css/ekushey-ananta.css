@@ -1,0 +1,11 @@
+/* Ekushey Ananta - license: see fonts/ekushey-ananta/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Ananta';
+  src: url('../fonts/ekushey-ananta/ekushey-ananta-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-ananta/ekushey-ananta-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

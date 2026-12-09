@@ -1,0 +1,11 @@
+/* Mohinee S_A Unicode - license: see fonts/mohinee-s-a-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mohinee S_A Unicode';
+  src: url('../fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.woff2') format('woff2'),
+       url('../fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

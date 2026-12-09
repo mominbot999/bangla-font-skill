@@ -1,0 +1,11 @@
+/* Shorif Choyon - license: see fonts/shorif-choyon/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Choyon';
+  src: url('../fonts/shorif-choyon/shorif-choyon-regular.woff2') format('woff2'),
+       url('../fonts/shorif-choyon/shorif-choyon-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

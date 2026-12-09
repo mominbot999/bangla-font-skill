@@ -1,0 +1,4 @@
+Mina
+License: OFL-1.1 (full text in /LICENSES)
+Designer/Foundry: 
+Copyright notice embedded in font: Copyright 2015 The Mina Project Authors, with Reserved Font Name 'Exo'

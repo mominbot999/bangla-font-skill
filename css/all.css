@@ -1,0 +1,1259 @@
+/* 16 December - license: see fonts/16-december/LICENSE.txt */
+
+@font-face {
+  font-family: '16 December';
+  src: url('../fonts/16-december/16-december-medium.woff2') format('woff2'),
+       url('../fonts/16-december/16-december-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Aayat 56 - license: see fonts/aayat-56/LICENSE.txt */
+
+@font-face {
+  font-family: 'Aayat 56';
+  src: url('../fonts/aayat-56/aayat-56-regular.woff2') format('woff2'),
+       url('../fonts/aayat-56/aayat-56-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ador Baksho - license: see fonts/ador-baksho/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ador Baksho';
+  src: url('../fonts/ador-baksho/ador-baksho-regular.woff2') format('woff2'),
+       url('../fonts/ador-baksho/ador-baksho-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ador Shodesh - license: see fonts/ador-shodesh/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ador Shodesh';
+  src: url('../fonts/ador-shodesh/ador-shodesh-regular.woff2') format('woff2'),
+       url('../fonts/ador-shodesh/ador-shodesh-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* AdorshoLipi - license: see fonts/adorsholipi/LICENSE.txt */
+
+@font-face {
+  font-family: 'AdorshoLipi';
+  src: url('../fonts/adorsholipi/adorsholipi-regular.woff2') format('woff2'),
+       url('../fonts/adorsholipi/adorsholipi-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Aikya - license: see fonts/aikya/LICENSE.txt */
+
+@font-face {
+  font-family: 'Aikya';
+  src: url('../fonts/aikya/aikya-bold.woff2') format('woff2'),
+       url('../fonts/aikya/aikya-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Amar Bangla - license: see fonts/amar-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Amar Bangla';
+  src: url('../fonts/amar-bangla/amar-bangla-regular.woff2') format('woff2'),
+       url('../fonts/amar-bangla/amar-bangla-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Amar Desh - license: see fonts/amar-desh/LICENSE.txt */
+
+@font-face {
+  font-family: 'Amar Desh';
+  src: url('../fonts/amar-desh/amar-desh-regular.woff2') format('woff2'),
+       url('../fonts/amar-desh/amar-desh-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Anna - license: see fonts/anna/LICENSE.txt */
+
+@font-face {
+  font-family: 'Anna';
+  src: url('../fonts/anna/anna-regular.woff2') format('woff2'),
+       url('../fonts/anna/anna-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Anna';
+  src: url('../fonts/anna/anna-bold.woff2') format('woff2'),
+       url('../fonts/anna/anna-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Arin Unicode - license: see fonts/arin-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Arin Unicode';
+  src: url('../fonts/arin-unicode/arin-unicode-regular.woff2') format('woff2'),
+       url('../fonts/arin-unicode/arin-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Atma - license: see fonts/atma/LICENSE.txt */
+
+@font-face {
+  font-family: 'Atma';
+  src: url('../fonts/atma/atma-regular.woff2') format('woff2'),
+       url('../fonts/atma/atma-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Atma';
+  src: url('../fonts/atma/atma-bold.woff2') format('woff2'),
+       url('../fonts/atma/atma-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Azad Pori Unicode - license: see fonts/azad-pori-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Azad Pori Unicode';
+  src: url('../fonts/azad-pori-unicode/azad-pori-unicode-regular.woff2') format('woff2'),
+       url('../fonts/azad-pori-unicode/azad-pori-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* BenSen - license: see fonts/bensen/LICENSE.txt */
+
+@font-face {
+  font-family: 'BenSen';
+  src: url('../fonts/bensen/bensen-regular.woff2') format('woff2'),
+       url('../fonts/bensen/bensen-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Bornoporichay - license: see fonts/bornoporichay/LICENSE.txt */
+
+@font-face {
+  font-family: 'Bornoporichay';
+  src: url('../fonts/bornoporichay/bornoporichay-light.woff2') format('woff2'),
+       url('../fonts/bornoporichay/bornoporichay-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Chilekotha - license: see fonts/chilekotha/LICENSE.txt */
+
+@font-face {
+  font-family: 'Chilekotha';
+  src: url('../fonts/chilekotha/chilekotha-regularitalic.woff2') format('woff2'),
+       url('../fonts/chilekotha/chilekotha-regularitalic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Aloucik - license: see fonts/ekushey-aloucik/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Aloucik';
+  src: url('../fonts/ekushey-aloucik/ekushey-aloucik-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-aloucik/ekushey-aloucik-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Amar Bangla - license: see fonts/ekushey-amar-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Amar Bangla';
+  src: url('../fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Amar Desh - license: see fonts/ekushey-amar-desh/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Amar Desh';
+  src: url('../fonts/ekushey-amar-desh/ekushey-amar-desh-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-amar-desh/ekushey-amar-desh-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Ananta - license: see fonts/ekushey-ananta/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Ananta';
+  src: url('../fonts/ekushey-ananta/ekushey-ananta-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-ananta/ekushey-ananta-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Azad - license: see fonts/ekushey-azad/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Azad';
+  src: url('../fonts/ekushey-azad/ekushey-azad-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-azad/ekushey-azad-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Bangla - license: see fonts/ekushey-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Bangla';
+  src: url('../fonts/ekushey-bangla/ekushey-bangla-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-bangla/ekushey-bangla-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Ekushey Bangla';
+  src: url('../fonts/ekushey-bangla/ekushey-bangla-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-bangla/ekushey-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Bangla Kolom - license: see fonts/ekushey-bangla-kolom/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Bangla Kolom';
+  src: url('../fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Belycon - license: see fonts/ekushey-belycon/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Belycon';
+  src: url('../fonts/ekushey-belycon/ekushey-belycon-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-belycon/ekushey-belycon-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Buriganga - license: see fonts/ekushey-buriganga/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Buriganga';
+  src: url('../fonts/ekushey-buriganga/ekushey-buriganga-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-buriganga/ekushey-buriganga-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Durga - license: see fonts/ekushey-durga/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Durga';
+  src: url('../fonts/ekushey-durga/ekushey-durga-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-durga/ekushey-durga-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Ekushey Durga';
+  src: url('../fonts/ekushey-durga/ekushey-durga-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-durga/ekushey-durga-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey February - license: see fonts/ekushey-february/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey February';
+  src: url('../fonts/ekushey-february/ekushey-february-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-february/ekushey-february-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Ghorautra - license: see fonts/ekushey-ghorautra/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Ghorautra';
+  src: url('../fonts/ekushey-ghorautra/ekushey-ghorautra-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-ghorautra/ekushey-ghorautra-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Godhuli - license: see fonts/ekushey-godhuli/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Godhuli';
+  src: url('../fonts/ekushey-godhuli/ekushey-godhuli-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-godhuli/ekushey-godhuli-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Kolom - license: see fonts/ekushey-kolom/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Kolom';
+  src: url('../fonts/ekushey-kolom/ekushey-kolom-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-kolom/ekushey-kolom-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Lal Sabuj - license: see fonts/ekushey-lal-sabuj/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Lal Sabuj';
+  src: url('../fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Lekhani - license: see fonts/ekushey-lekhani/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Lekhani';
+  src: url('../fonts/ekushey-lekhani/ekushey-lekhani-extralight.woff2') format('woff2'),
+       url('../fonts/ekushey-lekhani/ekushey-lekhani-extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Mohua - license: see fonts/ekushey-mohua/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Mohua';
+  src: url('../fonts/ekushey-mohua/ekushey-mohua-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-mohua/ekushey-mohua-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Mukto - license: see fonts/ekushey-mukto/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Mukto';
+  src: url('../fonts/ekushey-mukto/ekushey-mukto-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-mukto/ekushey-mukto-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Ekushey Mukto';
+  src: url('../fonts/ekushey-mukto/ekushey-mukto-bold.woff2') format('woff2'),
+       url('../fonts/ekushey-mukto/ekushey-mukto-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Puja - license: see fonts/ekushey-puja/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Puja';
+  src: url('../fonts/ekushey-puja/ekushey-puja-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-puja/ekushey-puja-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Punarbhaba - license: see fonts/ekushey-punarbhaba/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Punarbhaba';
+  src: url('../fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Saraswatii - license: see fonts/ekushey-saraswatii/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Saraswatii';
+  src: url('../fonts/ekushey-saraswatii/ekushey-saraswatii-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-saraswatii/ekushey-saraswatii-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Sharifa - license: see fonts/ekushey-sharifa/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Sharifa';
+  src: url('../fonts/ekushey-sharifa/ekushey-sharifa-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-sharifa/ekushey-sharifa-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Sornaly - license: see fonts/ekushey-sornaly/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Sornaly';
+  src: url('../fonts/ekushey-sornaly/ekushey-sornaly-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-sornaly/ekushey-sornaly-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Sumit - license: see fonts/ekushey-sumit/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Sumit';
+  src: url('../fonts/ekushey-sumit/ekushey-sumit-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-sumit/ekushey-sumit-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ekushey Sumon - license: see fonts/ekushey-sumon/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ekushey Sumon';
+  src: url('../fonts/ekushey-sumon/ekushey-sumon-regular.woff2') format('woff2'),
+       url('../fonts/ekushey-sumon/ekushey-sumon-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Fazlay Sejuti Unicode - license: see fonts/fazlay-sejuti-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Fazlay Sejuti Unicode';
+  src: url('../fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.woff2') format('woff2'),
+       url('../fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Galada - license: see fonts/galada/LICENSE.txt */
+
+@font-face {
+  font-family: 'Galada';
+  src: url('../fonts/galada/galada-regular.woff2') format('woff2'),
+       url('../fonts/galada/galada-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Galada Script Unicode - license: see fonts/galada-script-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Galada Script Unicode';
+  src: url('../fonts/galada-script-unicode/galada-script-unicode-bold.woff2') format('woff2'),
+       url('../fonts/galada-script-unicode/galada-script-unicode-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Harappa Lipi - license: see fonts/harappa-lipi/LICENSE.txt */
+
+@font-face {
+  font-family: 'Harappa Lipi';
+  src: url('../fonts/harappa-lipi/harappa-lipi-bold.woff2') format('woff2'),
+       url('../fonts/harappa-lipi/harappa-lipi-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Hind Siliguri - license: see fonts/hind-siliguri/LICENSE.txt */
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('../fonts/hind-siliguri/hind-siliguri-regular.woff2') format('woff2'),
+       url('../fonts/hind-siliguri/hind-siliguri-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('../fonts/hind-siliguri/hind-siliguri-medium.woff2') format('woff2'),
+       url('../fonts/hind-siliguri/hind-siliguri-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Hind Siliguri';
+  src: url('../fonts/hind-siliguri/hind-siliguri-bold.woff2') format('woff2'),
+       url('../fonts/hind-siliguri/hind-siliguri-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Hoogli - license: see fonts/hoogli/LICENSE.txt */
+
+@font-face {
+  font-family: 'Hoogli';
+  src: url('../fonts/hoogli/hoogli-light.woff2') format('woff2'),
+       url('../fonts/hoogli/hoogli-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Hortuki - license: see fonts/hortuki/LICENSE.txt */
+
+@font-face {
+  font-family: 'Hortuki';
+  src: url('../fonts/hortuki/hortuki-medium.woff2') format('woff2'),
+       url('../fonts/hortuki/hortuki-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Jannat - license: see fonts/jannat/LICENSE.txt */
+
+@font-face {
+  font-family: 'Jannat';
+  src: url('../fonts/jannat/jannat-regular.woff2') format('woff2'),
+       url('../fonts/jannat/jannat-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Kaiyum Sansisco - license: see fonts/kaiyum-sansisco/LICENSE.txt */
+
+@font-face {
+  font-family: 'Kaiyum Sansisco';
+  src: url('../fonts/kaiyum-sansisco/kaiyum-sansisco-regular.woff2') format('woff2'),
+       url('../fonts/kaiyum-sansisco/kaiyum-sansisco-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Kalpurush - license: see fonts/kalpurush/LICENSE.txt */
+
+@font-face {
+  font-family: 'Kalpurush';
+  src: url('../fonts/kalpurush/kalpurush-regular.woff2') format('woff2'),
+       url('../fonts/kalpurush/kalpurush-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Lal Sabuj - license: see fonts/lal-sabuj/LICENSE.txt */
+
+@font-face {
+  font-family: 'Lal Sabuj';
+  src: url('../fonts/lal-sabuj/lal-sabuj-regular.woff2') format('woff2'),
+       url('../fonts/lal-sabuj/lal-sabuj-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Likhan - license: see fonts/likhan/LICENSE.txt */
+
+@font-face {
+  font-family: 'Likhan';
+  src: url('../fonts/likhan/likhan-medium.woff2') format('woff2'),
+       url('../fonts/likhan/likhan-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Lohit Bengali - license: see fonts/lohit-bengali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Lohit Bengali';
+  src: url('../fonts/lohit-bengali/lohit-bengali-regular.woff2') format('woff2'),
+       url('../fonts/lohit-bengali/lohit-bengali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mashrafe Bangla Unicode - license: see fonts/mashrafe-bangla-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mashrafe Bangla Unicode';
+  src: url('../fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.woff2') format('woff2'),
+       url('../fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Matrahin - license: see fonts/matrahin/LICENSE.txt */
+
+@font-face {
+  font-family: 'Matrahin';
+  src: url('../fonts/matrahin/matrahin-regular.woff2') format('woff2'),
+       url('../fonts/matrahin/matrahin-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mina - license: see fonts/mina/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mina';
+  src: url('../fonts/mina/mina-regular.woff2') format('woff2'),
+       url('../fonts/mina/mina-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Mina';
+  src: url('../fonts/mina/mina-bold.woff2') format('woff2'),
+       url('../fonts/mina/mina-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mohinee S_A Unicode - license: see fonts/mohinee-s-a-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mohinee S_A Unicode';
+  src: url('../fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.woff2') format('woff2'),
+       url('../fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mridul - license: see fonts/mridul/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mridul';
+  src: url('../fonts/mridul/mridul-light.woff2') format('woff2'),
+       url('../fonts/mridul/mridul-light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Mridul';
+  src: url('../fonts/mridul/mridul-black.woff2') format('woff2'),
+       url('../fonts/mridul/mridul-black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mukti Narrow - license: see fonts/mukti-narrow/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mukti Narrow';
+  src: url('../fonts/mukti-narrow/mukti-narrow-regular.woff2') format('woff2'),
+       url('../fonts/mukti-narrow/mukti-narrow-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Mukto - license: see fonts/mukto/LICENSE.txt */
+
+@font-face {
+  font-family: 'Mukto';
+  src: url('../fonts/mukto/mukto-regular.woff2') format('woff2'),
+       url('../fonts/mukto/mukto-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Natasha S_A Unicode - license: see fonts/natasha-s-a-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Natasha S_A Unicode';
+  src: url('../fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.woff2') format('woff2'),
+       url('../fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Nilima - license: see fonts/nilima/LICENSE.txt */
+
+@font-face {
+  font-family: 'Nilima';
+  src: url('../fonts/nilima/nilima-black.woff2') format('woff2'),
+       url('../fonts/nilima/nilima-black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Noto Sans Bengali - license: see fonts/noto-sans-bengali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-regular.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali/noto-sans-bengali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-medium.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali/noto-sans-bengali-medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Sans Bengali';
+  src: url('../fonts/noto-sans-bengali/noto-sans-bengali-bold.woff2') format('woff2'),
+       url('../fonts/noto-sans-bengali/noto-sans-bengali-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Noto Serif Bengali - license: see fonts/noto-serif-bengali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Noto Serif Bengali';
+  src: url('../fonts/noto-serif-bengali/noto-serif-bengali-regular.woff2') format('woff2'),
+       url('../fonts/noto-serif-bengali/noto-serif-bengali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Noto Serif Bengali';
+  src: url('../fonts/noto-serif-bengali/noto-serif-bengali-bold.woff2') format('woff2'),
+       url('../fonts/noto-serif-bengali/noto-serif-bengali-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Nusair - license: see fonts/nusair/LICENSE.txt */
+
+@font-face {
+  font-family: 'Nusair';
+  src: url('../fonts/nusair/nusair-bold.woff2') format('woff2'),
+       url('../fonts/nusair/nusair-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Oporajita - license: see fonts/oporajita/LICENSE.txt */
+
+@font-face {
+  font-family: 'Oporajita';
+  src: url('../fonts/oporajita/oporajita-regular.woff2') format('woff2'),
+       url('../fonts/oporajita/oporajita-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Paapri - license: see fonts/paapri/LICENSE.txt */
+
+@font-face {
+  font-family: 'Paapri';
+  src: url('../fonts/paapri/paapri-regular.woff2') format('woff2'),
+       url('../fonts/paapri/paapri-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Prahosonik - license: see fonts/prahosonik/LICENSE.txt */
+
+@font-face {
+  font-family: 'Prahosonik';
+  src: url('../fonts/prahosonik/prahosonik-bold.woff2') format('woff2'),
+       url('../fonts/prahosonik/prahosonik-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Qayyum Book - license: see fonts/qayyum-book/LICENSE.txt */
+
+@font-face {
+  font-family: 'Qayyum Book';
+  src: url('../fonts/qayyum-book/qayyum-book-regular.woff2') format('woff2'),
+       url('../fonts/qayyum-book/qayyum-book-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Rafayet Rangan - license: see fonts/rafayet-rangan/LICENSE.txt */
+
+@font-face {
+  font-family: 'Rafayet Rangan';
+  src: url('../fonts/rafayet-rangan/rafayet-rangan-regular.woff2') format('woff2'),
+       url('../fonts/rafayet-rangan/rafayet-rangan-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Rasel Himel Unicode - license: see fonts/rasel-himel-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Rasel Himel Unicode';
+  src: url('../fonts/rasel-himel-unicode/rasel-himel-unicode-regular.woff2') format('woff2'),
+       url('../fonts/rasel-himel-unicode/rasel-himel-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Rasel Monohor - license: see fonts/rasel-monohor/LICENSE.txt */
+
+@font-face {
+  font-family: 'Rasel Monohor';
+  src: url('../fonts/rasel-monohor/rasel-monohor-regular.woff2') format('woff2'),
+       url('../fonts/rasel-monohor/rasel-monohor-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Roktakto Tuli - license: see fonts/roktakto-tuli/LICENSE.txt */
+
+@font-face {
+  font-family: 'Roktakto Tuli';
+  src: url('../fonts/roktakto-tuli/roktakto-tuli-extralight.woff2') format('woff2'),
+       url('../fonts/roktakto-tuli/roktakto-tuli-extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ruhin Ruhidia - license: see fonts/ruhin-ruhidia/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ruhin Ruhidia';
+  src: url('../fonts/ruhin-ruhidia/ruhin-ruhidia-bold.woff2') format('woff2'),
+       url('../fonts/ruhin-ruhidia/ruhin-ruhidia-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Ruposhi Bangla - license: see fonts/ruposhi-bangla/LICENSE.txt */
+
+@font-face {
+  font-family: 'Ruposhi Bangla';
+  src: url('../fonts/ruposhi-bangla/ruposhi-bangla-bold.woff2') format('woff2'),
+       url('../fonts/ruposhi-bangla/ruposhi-bangla-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Sadia Moontaha - license: see fonts/sadia-moontaha/LICENSE.txt */
+
+@font-face {
+  font-family: 'Sadia Moontaha';
+  src: url('../fonts/sadia-moontaha/sadia-moontaha-regular.woff2') format('woff2'),
+       url('../fonts/sadia-moontaha/sadia-moontaha-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shimanto - license: see fonts/shimanto/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shimanto';
+  src: url('../fonts/shimanto/shimanto-regular.woff2') format('woff2'),
+       url('../fonts/shimanto/shimanto-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Ador Unicode - license: see fonts/shorif-ador-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Ador Unicode';
+  src: url('../fonts/shorif-ador-unicode/shorif-ador-unicode-regular.woff2') format('woff2'),
+       url('../fonts/shorif-ador-unicode/shorif-ador-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Bongobondhu - license: see fonts/shorif-bongobondhu/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Bongobondhu';
+  src: url('../fonts/shorif-bongobondhu/shorif-bongobondhu-bold.woff2') format('woff2'),
+       url('../fonts/shorif-bongobondhu/shorif-bongobondhu-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Choyon - license: see fonts/shorif-choyon/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Choyon';
+  src: url('../fonts/shorif-choyon/shorif-choyon-regular.woff2') format('woff2'),
+       url('../fonts/shorif-choyon/shorif-choyon-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Ganga - license: see fonts/shorif-ganga/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Ganga';
+  src: url('../fonts/shorif-ganga/shorif-ganga-bold.woff2') format('woff2'),
+       url('../fonts/shorif-ganga/shorif-ganga-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Jesmin - license: see fonts/shorif-jesmin/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Jesmin';
+  src: url('../fonts/shorif-jesmin/shorif-jesmin-regular.woff2') format('woff2'),
+       url('../fonts/shorif-jesmin/shorif-jesmin-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Mitali - license: see fonts/shorif-mitali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Mitali';
+  src: url('../fonts/shorif-mitali/shorif-mitali-regular.woff2') format('woff2'),
+       url('../fonts/shorif-mitali/shorif-mitali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Padmabati - license: see fonts/shorif-padmabati/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Padmabati';
+  src: url('../fonts/shorif-padmabati/shorif-padmabati-regular.woff2') format('woff2'),
+       url('../fonts/shorif-padmabati/shorif-padmabati-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Sandwip - license: see fonts/shorif-sandwip/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Sandwip';
+  src: url('../fonts/shorif-sandwip/shorif-sandwip-regular.woff2') format('woff2'),
+       url('../fonts/shorif-sandwip/shorif-sandwip-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Shorif Teesta - license: see fonts/shorif-teesta/LICENSE.txt */
+
+@font-face {
+  font-family: 'Shorif Teesta';
+  src: url('../fonts/shorif-teesta/shorif-teesta-regular.woff2') format('woff2'),
+       url('../fonts/shorif-teesta/shorif-teesta-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Siyam Rupali - license: see fonts/siyam-rupali/LICENSE.txt */
+
+@font-face {
+  font-family: 'Siyam Rupali';
+  src: url('../fonts/siyam-rupali/siyam-rupali-regular.woff2') format('woff2'),
+       url('../fonts/siyam-rupali/siyam-rupali-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* SolaimanLipi - license: see fonts/solaimanlipi/LICENSE.txt */
+
+@font-face {
+  font-family: 'SolaimanLipi';
+  src: url('../fonts/solaimanlipi/solaimanlipi-regular.woff2') format('woff2'),
+       url('../fonts/solaimanlipi/solaimanlipi-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Somoyer Srot Unicode - license: see fonts/somoyer-srot-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Somoyer Srot Unicode';
+  src: url('../fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.woff2') format('woff2'),
+       url('../fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Sornaly - license: see fonts/sornaly/LICENSE.txt */
+
+@font-face {
+  font-family: 'Sornaly';
+  src: url('../fonts/sornaly/sornaly-regular.woff2') format('woff2'),
+       url('../fonts/sornaly/sornaly-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Subhasis UNICODE - license: see fonts/subhasis-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Subhasis UNICODE';
+  src: url('../fonts/subhasis-unicode/subhasis-unicode-regular.woff2') format('woff2'),
+       url('../fonts/subhasis-unicode/subhasis-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Tajin - license: see fonts/tajin/LICENSE.txt */
+
+@font-face {
+  font-family: 'Tajin';
+  src: url('../fonts/tajin/tajin-regular.woff2') format('woff2'),
+       url('../fonts/tajin/tajin-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Toha Borno Unicode - license: see fonts/toha-borno-unicode/LICENSE.txt */
+
+@font-face {
+  font-family: 'Toha Borno Unicode';
+  src: url('../fonts/toha-borno-unicode/toha-borno-unicode-regular.woff2') format('woff2'),
+       url('../fonts/toha-borno-unicode/toha-borno-unicode-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Tuli - license: see fonts/tuli/LICENSE.txt */
+
+@font-face {
+  font-family: 'Tuli';
+  src: url('../fonts/tuli/tuli-regular.woff2') format('woff2'),
+       url('../fonts/tuli/tuli-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}
+
+/* Upohar 56 - license: see fonts/upohar-56/LICENSE.txt */
+
+@font-face {
+  font-family: 'Upohar 56';
+  src: url('../fonts/upohar-56/upohar-56-regular.woff2') format('woff2'),
+       url('../fonts/upohar-56/upohar-56-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

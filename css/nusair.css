@@ -1,0 +1,11 @@
+/* Nusair - license: see fonts/nusair/LICENSE.txt */
+
+@font-face {
+  font-family: 'Nusair';
+  src: url('../fonts/nusair/nusair-bold.woff2') format('woff2'),
+       url('../fonts/nusair/nusair-bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

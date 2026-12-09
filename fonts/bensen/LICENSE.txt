@@ -1,0 +1,4 @@
+BenSen
+License: GPL-2.0-or-later (full text in /LICENSES)
+Designer/Foundry: Subrata Sen
+Copyright notice embedded in font: Designed by: Subrata Sen  This font is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either ve

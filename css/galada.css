@@ -1,0 +1,11 @@
+/* Galada - license: see fonts/galada/LICENSE.txt */
+
+@font-face {
+  font-family: 'Galada';
+  src: url('../fonts/galada/galada-regular.woff2') format('woff2'),
+       url('../fonts/galada/galada-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0980-09FF, U+0000-00FF, U+200C-200D, U+25CC;
+}

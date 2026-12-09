@@ -1,0 +1,1787 @@
+[
+  {
+    "family": "16 December",
+    "slug": "16-december",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/16-december.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "file_woff2": "fonts/16-december/16-december-medium.woff2",
+        "file_original": "fonts/16-december/16-december-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Aayat 56",
+    "slug": "aayat-56",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ihtisham Ahmed",
+    "use": "display",
+    "css": "css/aayat-56.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/aayat-56/aayat-56-regular.woff2",
+        "file_original": "fonts/aayat-56/aayat-56-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ador Baksho",
+    "slug": "ador-baksho",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Nurul Alam Ador",
+    "use": "display",
+    "css": "css/ador-baksho.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ador-baksho/ador-baksho-regular.woff2",
+        "file_original": "fonts/ador-baksho/ador-baksho-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ador Shodesh",
+    "slug": "ador-shodesh",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Nurul Alam Ador",
+    "use": "display",
+    "css": "css/ador-shodesh.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ador-shodesh/ador-shodesh-regular.woff2",
+        "file_original": "fonts/ador-shodesh/ador-shodesh-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "AdorshoLipi",
+    "slug": "adorsholipi",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Partha sarathi Pal",
+    "use": "body",
+    "css": "css/adorsholipi.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/adorsholipi/adorsholipi-regular.woff2",
+        "file_original": "fonts/adorsholipi/adorsholipi-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Aikya",
+    "slug": "aikya",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Neelakash Kshetrimayum (Latin subset based on Merriweather by Eben Sorkin)",
+    "use": "display",
+    "css": "css/aikya.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/aikya/aikya-bold.woff2",
+        "file_original": "fonts/aikya/aikya-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Amar Bangla",
+    "slug": "amar-bangla",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/amar-bangla.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/amar-bangla/amar-bangla-regular.woff2",
+        "file_original": "fonts/amar-bangla/amar-bangla-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Amar Desh",
+    "slug": "amar-desh",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/amar-desh.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/amar-desh/amar-desh-regular.woff2",
+        "file_original": "fonts/amar-desh/amar-desh-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Anna",
+    "slug": "anna",
+    "license": [
+      "GPL-2.0-or-later",
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/anna.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/anna/anna-regular.woff2",
+        "file_original": "fonts/anna/anna-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/anna/anna-bold.woff2",
+        "file_original": "fonts/anna/anna-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Arin Unicode",
+    "slug": "arin-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ghulam Farooque Ahmed",
+    "use": "display",
+    "css": "css/arin-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/arin-unicode/arin-unicode-regular.woff2",
+        "file_original": "fonts/arin-unicode/arin-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Atma",
+    "slug": "atma",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Gregori Vincens, Jeremie Hornus, Riccardo Olocco, Yoann Minet.",
+    "use": "body",
+    "css": "css/atma.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/atma/atma-regular.woff2",
+        "file_original": "fonts/atma/atma-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/atma/atma-bold.woff2",
+        "file_original": "fonts/atma/atma-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Azad Pori Unicode",
+    "slug": "azad-pori-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Abul Kalam Azad",
+    "use": "display",
+    "css": "css/azad-pori-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/azad-pori-unicode/azad-pori-unicode-regular.woff2",
+        "file_original": "fonts/azad-pori-unicode/azad-pori-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "BenSen",
+    "slug": "bensen",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Subrata Sen",
+    "use": "body",
+    "css": "css/bensen.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/bensen/bensen-regular.woff2",
+        "file_original": "fonts/bensen/bensen-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Bornoporichay",
+    "slug": "bornoporichay",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Subhadip Roy",
+    "use": "display",
+    "css": "css/bornoporichay.css",
+    "styles": [
+      {
+        "weight": 300,
+        "italic": false,
+        "file_woff2": "fonts/bornoporichay/bornoporichay-light.woff2",
+        "file_original": "fonts/bornoporichay/bornoporichay-light.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Chilekotha",
+    "slug": "chilekotha",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Md. Shamim Reza",
+    "use": "display",
+    "css": "css/chilekotha.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": true,
+        "file_woff2": "fonts/chilekotha/chilekotha-regularitalic.woff2",
+        "file_original": "fonts/chilekotha/chilekotha-regularitalic.otf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Aloucik",
+    "slug": "ekushey-aloucik",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ekushey & Fontbaaz",
+    "use": "display",
+    "css": "css/ekushey-aloucik.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-aloucik/ekushey-aloucik-regular.woff2",
+        "file_original": "fonts/ekushey-aloucik/ekushey-aloucik-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Amar Bangla",
+    "slug": "ekushey-amar-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-amar-bangla.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.woff2",
+        "file_original": "fonts/ekushey-amar-bangla/ekushey-amar-bangla-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Amar Desh",
+    "slug": "ekushey-amar-desh",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-amar-desh.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-amar-desh/ekushey-amar-desh-regular.woff2",
+        "file_original": "fonts/ekushey-amar-desh/ekushey-amar-desh-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Ananta",
+    "slug": "ekushey-ananta",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-ananta.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-ananta/ekushey-ananta-regular.woff2",
+        "file_original": "fonts/ekushey-ananta/ekushey-ananta-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Azad",
+    "slug": "ekushey-azad",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-azad.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-azad/ekushey-azad-regular.woff2",
+        "file_original": "fonts/ekushey-azad/ekushey-azad-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Bangla",
+    "slug": "ekushey-bangla",
+    "license": [
+      "GPL-2.0-or-later",
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "body",
+    "css": "css/ekushey-bangla.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-bangla/ekushey-bangla-regular.woff2",
+        "file_original": "fonts/ekushey-bangla/ekushey-bangla-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-bangla/ekushey-bangla-bold.woff2",
+        "file_original": "fonts/ekushey-bangla/ekushey-bangla-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Bangla Kolom",
+    "slug": "ekushey-bangla-kolom",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-bangla-kolom.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.woff2",
+        "file_original": "fonts/ekushey-bangla-kolom/ekushey-bangla-kolom-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Belycon",
+    "slug": "ekushey-belycon",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ekushey & Fontbaaz",
+    "use": "display",
+    "css": "css/ekushey-belycon.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-belycon/ekushey-belycon-regular.woff2",
+        "file_original": "fonts/ekushey-belycon/ekushey-belycon-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Buriganga",
+    "slug": "ekushey-buriganga",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-buriganga.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-buriganga/ekushey-buriganga-regular.woff2",
+        "file_original": "fonts/ekushey-buriganga/ekushey-buriganga-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Durga",
+    "slug": "ekushey-durga",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-durga.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-durga/ekushey-durga-regular.woff2",
+        "file_original": "fonts/ekushey-durga/ekushey-durga-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-durga/ekushey-durga-bold.woff2",
+        "file_original": "fonts/ekushey-durga/ekushey-durga-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey February",
+    "slug": "ekushey-february",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-february.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-february/ekushey-february-regular.woff2",
+        "file_original": "fonts/ekushey-february/ekushey-february-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Ghorautra",
+    "slug": "ekushey-ghorautra",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-ghorautra.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-ghorautra/ekushey-ghorautra-bold.woff2",
+        "file_original": "fonts/ekushey-ghorautra/ekushey-ghorautra-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Godhuli",
+    "slug": "ekushey-godhuli",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-godhuli.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-godhuli/ekushey-godhuli-regular.woff2",
+        "file_original": "fonts/ekushey-godhuli/ekushey-godhuli-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Kolom",
+    "slug": "ekushey-kolom",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-kolom.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-kolom/ekushey-kolom-regular.woff2",
+        "file_original": "fonts/ekushey-kolom/ekushey-kolom-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Lal Sabuj",
+    "slug": "ekushey-lal-sabuj",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-lal-sabuj.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.woff2",
+        "file_original": "fonts/ekushey-lal-sabuj/ekushey-lal-sabuj-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Lekhani",
+    "slug": "ekushey-lekhani",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ekushey",
+    "use": "display",
+    "css": "css/ekushey-lekhani.css",
+    "styles": [
+      {
+        "weight": 200,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-lekhani/ekushey-lekhani-extralight.woff2",
+        "file_original": "fonts/ekushey-lekhani/ekushey-lekhani-extralight.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Mohua",
+    "slug": "ekushey-mohua",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-mohua.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-mohua/ekushey-mohua-regular.woff2",
+        "file_original": "fonts/ekushey-mohua/ekushey-mohua-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Mukto",
+    "slug": "ekushey-mukto",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-mukto.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-mukto/ekushey-mukto-regular.woff2",
+        "file_original": "fonts/ekushey-mukto/ekushey-mukto-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-mukto/ekushey-mukto-bold.woff2",
+        "file_original": "fonts/ekushey-mukto/ekushey-mukto-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Puja",
+    "slug": "ekushey-puja",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-puja.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-puja/ekushey-puja-regular.woff2",
+        "file_original": "fonts/ekushey-puja/ekushey-puja-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Punarbhaba",
+    "slug": "ekushey-punarbhaba",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-punarbhaba.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.woff2",
+        "file_original": "fonts/ekushey-punarbhaba/ekushey-punarbhaba-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Saraswatii",
+    "slug": "ekushey-saraswatii",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-saraswatii.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-saraswatii/ekushey-saraswatii-regular.woff2",
+        "file_original": "fonts/ekushey-saraswatii/ekushey-saraswatii-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Sharifa",
+    "slug": "ekushey-sharifa",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-sharifa.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-sharifa/ekushey-sharifa-regular.woff2",
+        "file_original": "fonts/ekushey-sharifa/ekushey-sharifa-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Sornaly",
+    "slug": "ekushey-sornaly",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-sornaly.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-sornaly/ekushey-sornaly-regular.woff2",
+        "file_original": "fonts/ekushey-sornaly/ekushey-sornaly-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Sumit",
+    "slug": "ekushey-sumit",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/ekushey-sumit.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-sumit/ekushey-sumit-regular.woff2",
+        "file_original": "fonts/ekushey-sumit/ekushey-sumit-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ekushey Sumon",
+    "slug": "ekushey-sumon",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/ekushey-sumon.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/ekushey-sumon/ekushey-sumon-regular.woff2",
+        "file_original": "fonts/ekushey-sumon/ekushey-sumon-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Fazlay Sejuti Unicode",
+    "slug": "fazlay-sejuti-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ahmed Fazlay Rabbi",
+    "use": "display",
+    "css": "css/fazlay-sejuti-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.woff2",
+        "file_original": "fonts/fazlay-sejuti-unicode/fazlay-sejuti-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Galada",
+    "slug": "galada",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Latin by Pablo Impallari, Bengali by Jeremie Hornus, Yoann Minet, and Juan Bruce",
+    "use": "display",
+    "css": "css/galada.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/galada/galada-regular.woff2",
+        "file_original": "fonts/galada/galada-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Galada Script Unicode",
+    "slug": "galada-script-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Latin by Pablo Impallari, Bengali by Jeremie Hornus, Yoann Minet, and Juan Bruce",
+    "use": "display",
+    "css": "css/galada-script-unicode.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/galada-script-unicode/galada-script-unicode-bold.woff2",
+        "file_original": "fonts/galada-script-unicode/galada-script-unicode-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Harappa Lipi",
+    "slug": "harappa-lipi",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Subhadip Roy",
+    "use": "display",
+    "css": "css/harappa-lipi.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/harappa-lipi/harappa-lipi-bold.woff2",
+        "file_original": "fonts/harappa-lipi/harappa-lipi-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Hind Siliguri",
+    "slug": "hind-siliguri",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Jyotish Sonowal",
+    "use": "body",
+    "css": "css/hind-siliguri.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/hind-siliguri/hind-siliguri-regular.woff2",
+        "file_original": "fonts/hind-siliguri/hind-siliguri-regular.ttf"
+      },
+      {
+        "weight": 500,
+        "italic": false,
+        "file_woff2": "fonts/hind-siliguri/hind-siliguri-medium.woff2",
+        "file_original": "fonts/hind-siliguri/hind-siliguri-medium.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/hind-siliguri/hind-siliguri-bold.woff2",
+        "file_original": "fonts/hind-siliguri/hind-siliguri-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Hoogli",
+    "slug": "hoogli",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Anand Singh Naorem",
+    "use": "display",
+    "css": "css/hoogli.css",
+    "styles": [
+      {
+        "weight": 300,
+        "italic": false,
+        "file_woff2": "fonts/hoogli/hoogli-light.woff2",
+        "file_original": "fonts/hoogli/hoogli-light.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Hortuki",
+    "slug": "hortuki",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Deepayan Sarkar",
+    "use": "display",
+    "css": "css/hortuki.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "file_woff2": "fonts/hortuki/hortuki-medium.woff2",
+        "file_original": "fonts/hortuki/hortuki-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Jannat",
+    "slug": "jannat",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/jannat.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/jannat/jannat-regular.woff2",
+        "file_original": "fonts/jannat/jannat-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Kaiyum Sansisco",
+    "slug": "kaiyum-sansisco",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "bongolipi.com",
+    "use": "display",
+    "css": "css/kaiyum-sansisco.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/kaiyum-sansisco/kaiyum-sansisco-regular.woff2",
+        "file_original": "fonts/kaiyum-sansisco/kaiyum-sansisco-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Kalpurush",
+    "slug": "kalpurush",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Md. Tanbin Islam Siyam",
+    "use": "body",
+    "css": "css/kalpurush.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/kalpurush/kalpurush-regular.woff2",
+        "file_original": "fonts/kalpurush/kalpurush-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lal Sabuj",
+    "slug": "lal-sabuj",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/lal-sabuj.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/lal-sabuj/lal-sabuj-regular.woff2",
+        "file_original": "fonts/lal-sabuj/lal-sabuj-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Likhan",
+    "slug": "likhan",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Deepayan Sarkar",
+    "use": "body",
+    "css": "css/likhan.css",
+    "styles": [
+      {
+        "weight": 500,
+        "italic": false,
+        "file_woff2": "fonts/likhan/likhan-medium.woff2",
+        "file_original": "fonts/likhan/likhan-medium.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Lohit Bengali",
+    "slug": "lohit-bengali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "body",
+    "css": "css/lohit-bengali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/lohit-bengali/lohit-bengali-regular.woff2",
+        "file_original": "fonts/lohit-bengali/lohit-bengali-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mashrafe Bangla Unicode",
+    "slug": "mashrafe-bangla-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "M R I KHOKON",
+    "use": "display",
+    "css": "css/mashrafe-bangla-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.woff2",
+        "file_original": "fonts/mashrafe-bangla-unicode/mashrafe-bangla-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Matrahin",
+    "slug": "matrahin",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Mostafizur Rahman",
+    "use": "display",
+    "css": "css/matrahin.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/matrahin/matrahin-regular.woff2",
+        "file_original": "fonts/matrahin/matrahin-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mina",
+    "slug": "mina",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "body",
+    "css": "css/mina.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/mina/mina-regular.woff2",
+        "file_original": "fonts/mina/mina-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/mina/mina-bold.woff2",
+        "file_original": "fonts/mina/mina-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mohinee S_A Unicode",
+    "slug": "mohinee-s-a-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Mohinee S_A © All Rights Reserved by Fontographer Saeed Alamgir",
+    "use": "display",
+    "css": "css/mohinee-s-a-unicode.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.woff2",
+        "file_original": "fonts/mohinee-s-a-unicode/mohinee-s-a-unicode-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mridul",
+    "slug": "mridul",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Thouhedul Islam Himel",
+    "use": "display",
+    "css": "css/mridul.css",
+    "styles": [
+      {
+        "weight": 300,
+        "italic": false,
+        "file_woff2": "fonts/mridul/mridul-light.woff2",
+        "file_original": "fonts/mridul/mridul-light.ttf"
+      },
+      {
+        "weight": 900,
+        "italic": false,
+        "file_woff2": "fonts/mridul/mridul-black.woff2",
+        "file_original": "fonts/mridul/mridul-black.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mukti Narrow",
+    "slug": "mukti-narrow",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Dr Anirban Mitra",
+    "use": "body",
+    "css": "css/mukti-narrow.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/mukti-narrow/mukti-narrow-regular.woff2",
+        "file_original": "fonts/mukti-narrow/mukti-narrow-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Mukto",
+    "slug": "mukto",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/mukto.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/mukto/mukto-regular.woff2",
+        "file_original": "fonts/mukto/mukto-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Natasha S_A Unicode",
+    "slug": "natasha-s-a-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Fontographer Saeed Alamgir",
+    "use": "display",
+    "css": "css/natasha-s-a-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.woff2",
+        "file_original": "fonts/natasha-s-a-unicode/natasha-s-a-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Nilima",
+    "slug": "nilima",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Niladri Shekhar Bala",
+    "use": "display",
+    "css": "css/nilima.css",
+    "styles": [
+      {
+        "weight": 900,
+        "italic": false,
+        "file_woff2": "fonts/nilima/nilima-black.woff2",
+        "file_original": "fonts/nilima/nilima-black.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Sans Bengali",
+    "slug": "noto-sans-bengali",
+    "license": [
+      "GPL-2.0-or-later",
+      "OFL-1.1"
+    ],
+    "designer": "",
+    "use": "body",
+    "css": "css/noto-sans-bengali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-regular.woff2",
+        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-regular.ttf"
+      },
+      {
+        "weight": 500,
+        "italic": false,
+        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-medium.woff2",
+        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-medium.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/noto-sans-bengali/noto-sans-bengali-bold.woff2",
+        "file_original": "fonts/noto-sans-bengali/noto-sans-bengali-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Noto Serif Bengali",
+    "slug": "noto-serif-bengali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Indian Type Foundry",
+    "use": "body",
+    "css": "css/noto-serif-bengali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/noto-serif-bengali/noto-serif-bengali-regular.woff2",
+        "file_original": "fonts/noto-serif-bengali/noto-serif-bengali-regular.ttf"
+      },
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/noto-serif-bengali/noto-serif-bengali-bold.woff2",
+        "file_original": "fonts/noto-serif-bengali/noto-serif-bengali-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Nusair",
+    "slug": "nusair",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Desinged by S M Rashed Ahmmed, Unicode developed by S M Rashed Ahmmed",
+    "use": "display",
+    "css": "css/nusair.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/nusair/nusair-bold.woff2",
+        "file_original": "fonts/nusair/nusair-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Oporajita",
+    "slug": "oporajita",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Oporajita by Mashbik Mathew",
+    "use": "display",
+    "css": "css/oporajita.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/oporajita/oporajita-regular.woff2",
+        "file_original": "fonts/oporajita/oporajita-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Paapri",
+    "slug": "paapri",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/paapri.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/paapri/paapri-regular.woff2",
+        "file_original": "fonts/paapri/paapri-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Prahosonik",
+    "slug": "prahosonik",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Mahothir Mohammad",
+    "use": "display",
+    "css": "css/prahosonik.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/prahosonik/prahosonik-bold.woff2",
+        "file_original": "fonts/prahosonik/prahosonik-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Qayyum Book",
+    "slug": "qayyum-book",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "Solaiman Karim",
+    "use": "display",
+    "css": "css/qayyum-book.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/qayyum-book/qayyum-book-regular.woff2",
+        "file_original": "fonts/qayyum-book/qayyum-book-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rafayet Rangan",
+    "slug": "rafayet-rangan",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Rafayet Ahmed Shakil",
+    "use": "display",
+    "css": "css/rafayet-rangan.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/rafayet-rangan/rafayet-rangan-regular.woff2",
+        "file_original": "fonts/rafayet-rangan/rafayet-rangan-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rasel Himel Unicode",
+    "slug": "rasel-himel-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ahsun Al Mahfuz Rasel",
+    "use": "display",
+    "css": "css/rasel-himel-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/rasel-himel-unicode/rasel-himel-unicode-regular.woff2",
+        "file_original": "fonts/rasel-himel-unicode/rasel-himel-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Rasel Monohor",
+    "slug": "rasel-monohor",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Designe & Develop by Rasel",
+    "use": "display",
+    "css": "css/rasel-monohor.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/rasel-monohor/rasel-monohor-regular.woff2",
+        "file_original": "fonts/rasel-monohor/rasel-monohor-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Roktakto Tuli",
+    "slug": "roktakto-tuli",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Risat Rajin",
+    "use": "display",
+    "css": "css/roktakto-tuli.css",
+    "styles": [
+      {
+        "weight": 200,
+        "italic": false,
+        "file_woff2": "fonts/roktakto-tuli/roktakto-tuli-extralight.woff2",
+        "file_original": "fonts/roktakto-tuli/roktakto-tuli-extralight.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ruhin Ruhidia",
+    "slug": "ruhin-ruhidia",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Sakib Hasan Ruhin",
+    "use": "display",
+    "css": "css/ruhin-ruhidia.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ruhin-ruhidia/ruhin-ruhidia-bold.woff2",
+        "file_original": "fonts/ruhin-ruhidia/ruhin-ruhidia-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Ruposhi Bangla",
+    "slug": "ruposhi-bangla",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Niladri Shekhar Bala",
+    "use": "display",
+    "css": "css/ruposhi-bangla.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/ruposhi-bangla/ruposhi-bangla-bold.woff2",
+        "file_original": "fonts/ruposhi-bangla/ruposhi-bangla-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sadia Moontaha",
+    "slug": "sadia-moontaha",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Sadia Afroz",
+    "use": "display",
+    "css": "css/sadia-moontaha.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/sadia-moontaha/sadia-moontaha-regular.woff2",
+        "file_original": "fonts/sadia-moontaha/sadia-moontaha-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shimanto",
+    "slug": "shimanto",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/shimanto.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shimanto/shimanto-regular.woff2",
+        "file_original": "fonts/shimanto/shimanto-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Ador Unicode",
+    "slug": "shorif-ador-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir",
+    "use": "display",
+    "css": "css/shorif-ador-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-ador-unicode/shorif-ador-unicode-regular.woff2",
+        "file_original": "fonts/shorif-ador-unicode/shorif-ador-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Bongobondhu",
+    "slug": "shorif-bongobondhu",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
+    "use": "display",
+    "css": "css/shorif-bongobondhu.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/shorif-bongobondhu/shorif-bongobondhu-bold.woff2",
+        "file_original": "fonts/shorif-bongobondhu/shorif-bongobondhu-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Choyon",
+    "slug": "shorif-choyon",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
+    "use": "display",
+    "css": "css/shorif-choyon.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-choyon/shorif-choyon-regular.woff2",
+        "file_original": "fonts/shorif-choyon/shorif-choyon-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Ganga",
+    "slug": "shorif-ganga",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
+    "use": "display",
+    "css": "css/shorif-ganga.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/shorif-ganga/shorif-ganga-bold.woff2",
+        "file_original": "fonts/shorif-ganga/shorif-ganga-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Jesmin",
+    "slug": "shorif-jesmin",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir",
+    "use": "display",
+    "css": "css/shorif-jesmin.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-jesmin/shorif-jesmin-regular.woff2",
+        "file_original": "fonts/shorif-jesmin/shorif-jesmin-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Mitali",
+    "slug": "shorif-mitali",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
+    "use": "display",
+    "css": "css/shorif-mitali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-mitali/shorif-mitali-regular.woff2",
+        "file_original": "fonts/shorif-mitali/shorif-mitali-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Padmabati",
+    "slug": "shorif-padmabati",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir",
+    "use": "display",
+    "css": "css/shorif-padmabati.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-padmabati/shorif-padmabati-regular.woff2",
+        "file_original": "fonts/shorif-padmabati/shorif-padmabati-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Sandwip",
+    "slug": "shorif-sandwip",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir, Shorif art & Design, e-mail : shorifart@gmail.com, facebook : Shorif2001",
+    "use": "display",
+    "css": "css/shorif-sandwip.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-sandwip/shorif-sandwip-regular.woff2",
+        "file_original": "fonts/shorif-sandwip/shorif-sandwip-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Shorif Teesta",
+    "slug": "shorif-teesta",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Shorif Uddin Shishir",
+    "use": "display",
+    "css": "css/shorif-teesta.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/shorif-teesta/shorif-teesta-regular.woff2",
+        "file_original": "fonts/shorif-teesta/shorif-teesta-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Siyam Rupali",
+    "slug": "siyam-rupali",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "body",
+    "css": "css/siyam-rupali.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/siyam-rupali/siyam-rupali-regular.woff2",
+        "file_original": "fonts/siyam-rupali/siyam-rupali-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "SolaimanLipi",
+    "slug": "solaimanlipi",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Solaiman Karim",
+    "use": "body",
+    "css": "css/solaimanlipi.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/solaimanlipi/solaimanlipi-regular.woff2",
+        "file_original": "fonts/solaimanlipi/solaimanlipi-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Somoyer Srot Unicode",
+    "slug": "somoyer-srot-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Rahman R Hillol, hillolvai@gmail.com, +8801722222609",
+    "use": "display",
+    "css": "css/somoyer-srot-unicode.css",
+    "styles": [
+      {
+        "weight": 700,
+        "italic": false,
+        "file_woff2": "fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.woff2",
+        "file_original": "fonts/somoyer-srot-unicode/somoyer-srot-unicode-bold.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Sornaly",
+    "slug": "sornaly",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Al Mamun Sumon",
+    "use": "display",
+    "css": "css/sornaly.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/sornaly/sornaly-regular.woff2",
+        "file_original": "fonts/sornaly/sornaly-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Subhasis UNICODE",
+    "slug": "subhasis-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Subhadip Roy",
+    "use": "display",
+    "css": "css/subhasis-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/subhasis-unicode/subhasis-unicode-regular.woff2",
+        "file_original": "fonts/subhasis-unicode/subhasis-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Tajin",
+    "slug": "tajin",
+    "license": [
+      "GPL-2.0-or-later"
+    ],
+    "designer": "",
+    "use": "display",
+    "css": "css/tajin.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/tajin/tajin-regular.woff2",
+        "file_original": "fonts/tajin/tajin-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Toha Borno Unicode",
+    "slug": "toha-borno-unicode",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Taufiqur Rahman",
+    "use": "display",
+    "css": "css/toha-borno-unicode.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/toha-borno-unicode/toha-borno-unicode-regular.woff2",
+        "file_original": "fonts/toha-borno-unicode/toha-borno-unicode-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Tuli",
+    "slug": "tuli",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Risat Rajin",
+    "use": "display",
+    "css": "css/tuli.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/tuli/tuli-regular.woff2",
+        "file_original": "fonts/tuli/tuli-regular.ttf"
+      }
+    ]
+  },
+  {
+    "family": "Upohar 56",
+    "slug": "upohar-56",
+    "license": [
+      "OFL-1.1"
+    ],
+    "designer": "Ihtishaam Ahmed",
+    "use": "display",
+    "css": "css/upohar-56.css",
+    "styles": [
+      {
+        "weight": 400,
+        "italic": false,
+        "file_woff2": "fonts/upohar-56/upohar-56-regular.woff2",
+        "file_original": "fonts/upohar-56/upohar-56-regular.ttf"
+      }
+    ]
+  }
+]
